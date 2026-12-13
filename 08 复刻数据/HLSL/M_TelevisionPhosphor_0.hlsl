@@ -1,0 +1,1 @@
+float2 p=frac(UV); float edge=saturate(1.12-1.1*dot(p-.5,p-.5)); float scan=frac(p.y*57.)>.26?1.:.64; return float3(.075,.162,.18)*edge*scan;

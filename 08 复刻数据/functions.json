@@ -1,0 +1,881 @@
+{
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/HomeAdventureDirector.cpp": {
+  "AHomeAdventureDirector::AHomeAdventureDirector": [
+   90
+  ],
+  "AHomeAdventureDirector::Find": [
+   95
+  ],
+  "AHomeAdventureDirector::Slot": [
+   101
+  ],
+  "AHomeAdventureDirector::HasCheckpoint": [
+   108
+  ],
+  "AHomeAdventureDirector::WantsResume": [
+   114
+  ],
+  "AHomeAdventureDirector::IsBedroom": [
+   120
+  ],
+  "AHomeAdventureDirector::BeginPlay": [
+   124
+  ],
+  "AHomeAdventureDirector::BindGame": [
+   169
+  ],
+  "AHomeAdventureDirector::CanStartCorridor": [
+   233
+  ],
+  "AHomeAdventureDirector::CanOpenBedroom": [
+   234
+  ],
+  "AHomeAdventureDirector::CanOpenMap": [
+   235
+  ],
+  "AHomeAdventureDirector::SetQuest": [
+   240
+  ],
+  "AHomeAdventureDirector::UpdateObjective": [
+   248
+  ],
+  "AHomeAdventureDirector::SetFlame": [
+   288
+  ],
+  "AHomeAdventureDirector::SetLighterReach": [
+   295
+  ],
+  "AHomeAdventureDirector::ToggleLighter": [
+   308
+  ],
+  "AHomeAdventureDirector::UpdateFlame": [
+   315
+  ],
+  "AHomeAdventureDirector::UpdateBedroomLights": [
+   329
+  ],
+  "AHomeAdventureDirector::SetLights": [
+   356
+  ],
+  "AHomeAdventureDirector::RefreshRoomLights": [
+   375
+  ],
+  "AHomeAdventureDirector::Hint": [
+   382
+  ],
+  "AHomeAdventureDirector::Page": [
+   386
+  ],
+  "AHomeAdventureDirector::EndDialogue": [
+   396
+  ],
+  "AHomeAdventureDirector::Choice": [
+   423
+  ],
+  "AHomeAdventureDirector::CodeAccepted": [
+   430
+  ],
+  "AHomeAdventureDirector::OpenStoreDoor": [
+   436
+  ],
+  "AHomeAdventureDirector::OnCorridorStarted": [
+   458
+  ],
+  "AHomeAdventureDirector::OnHuntChaseStarted": [
+   464
+  ],
+  "AHomeAdventureDirector::OnHuntEscaped": [
+   465
+  ],
+  "AHomeAdventureDirector::OnScareFinished": [
+   474
+  ],
+  "AHomeAdventureDirector::OnEndingFinished": [
+   475
+  ],
+  "AHomeAdventureDirector::RefreshFocus": [
+   485
+  ],
+  "AHomeAdventureDirector::SetClosetAnchor": [
+   489
+  ],
+  "AHomeAdventureDirector::PrepareClosetView": [
+   493
+  ],
+  "AHomeAdventureDirector::UpdateClosetView": [
+   521
+  ],
+  "AHomeAdventureDirector::GetExitDepthCm": [
+   563
+  ],
+  "AHomeAdventureDirector::UpdateExitPassage": [
+   571
+  ],
+  "AHomeAdventureDirector::UpdateFocus": [
+   595
+  ],
+  "AHomeAdventureDirector::UseQuestItem": [
+   630
+  ],
+  "AHomeAdventureDirector::Use": [
+   634
+  ],
+  "AHomeAdventureDirector::AllowDoorUse": [
+   684
+  ],
+  "AHomeAdventureDirector::Door": [
+   689
+  ],
+  "AHomeAdventureDirector::SyncProps": [
+   699
+  ],
+  "AHomeAdventureDirector::UpdateWorld": [
+   717
+  ],
+  "AHomeAdventureDirector::Tick": [
+   816
+  ],
+  "AHomeAdventureDirector::SaveItemCheckpoint": [
+   827
+  ],
+  "AHomeAdventureDirector::RecordBiteDeath": [
+   831
+  ],
+  "AHomeAdventureDirector::SaveCheckpoint": [
+   840
+  ],
+  "AHomeAdventureDirector::RestoreAdventure": [
+   857
+  ],
+  "AHomeAdventureDirector::EndPlay": [
+   880
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/HomeAdventureUI.cpp": {
+  "UHomeAdventureUI::UHomeAdventureUI": [
+   61
+  ],
+  "UHomeAdventureUI::Connect": [
+   79
+  ],
+  "UHomeAdventureUI::SetItems": [
+   106
+  ],
+  "UHomeAdventureUI::SetObjective": [
+   111
+  ],
+  "UHomeAdventureUI::SetPrompt": [
+   116
+  ],
+  "UHomeAdventureUI::ClearPrompt": [
+   120
+  ],
+  "UHomeAdventureUI::GetInteractionMouseSize": [
+   121
+  ],
+  "UHomeAdventureUI::DrawInteractionMouse": [
+   125
+  ],
+  "UHomeAdventureUI::DrawAdventureInteractionMouse": [
+   157
+  ],
+  "UHomeAdventureUI::ShouldDrawLegacyPrompts": [
+   167
+  ],
+  "UHomeAdventureUI::TickComponent": [
+   174
+  ],
+  "UHomeAdventureUI::OpenMap": [
+   206
+  ],
+  "UHomeAdventureUI::OpenChoice": [
+   212
+  ],
+  "UHomeAdventureUI::AreChoiceOptionsVisible": [
+   221
+  ],
+  "UHomeAdventureUI::OpenKeypad": [
+   225
+  ],
+  "UHomeAdventureUI::SetModal": [
+   229
+  ],
+  "UHomeAdventureUI::CloseModal": [
+   255
+  ],
+  "UHomeAdventureUI::Choose": [
+   270
+  ],
+  "UHomeAdventureUI::EnterDigit": [
+   275
+  ],
+  "UHomeAdventureUI::IsInventoryVisible": [
+   292
+  ],
+  "UHomeAdventureUI::SetCinematicCover": [
+   301
+  ],
+  "UHomeAdventureUI::ShowEnding": [
+   313
+  ],
+  "UHomeAdventureUI::EndPlay": [
+   318
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/HomeAudio.cpp": {
+  "UHomeAudioSubsystem::From": [
+   13
+  ],
+  "UHomeAudioSubsystem::DoesSupportWorldType": [
+   19
+  ],
+  "UHomeAudioSubsystem::Initialize": [
+   24
+  ],
+  "UHomeAudioSubsystem::OnWorldBeginPlay": [
+   32
+  ],
+  "UHomeAudioSubsystem::Deinitialize": [
+   39
+  ],
+  "UHomeAudioSubsystem::SetVolumes": [
+   51
+  ],
+  "UHomeAudioSubsystem::Effect": [
+   62
+  ],
+  "UHomeAudioSubsystem::Play2D": [
+   71
+  ],
+  "UHomeSoundLibrary::PlayHomeStep": [
+   77
+  ],
+  "UHomeAudioSubsystem::PaintingDrop": [
+   83
+  ],
+  "UHomeAudioSubsystem::Flicker": [
+   91
+  ],
+  "UHomeAudioSubsystem::PlayHuntVariation": [
+   96
+  ],
+  "UHomeAudioSubsystem::ClawSwing": [
+   122
+  ],
+  "UHomeAudioSubsystem::BreakObjects": [
+   128
+  ],
+  "UHomeAudioSubsystem::RisingDebris": [
+   134
+  ],
+  "UHomeAudioSubsystem::PlayFlicker": [
+   141
+  ],
+  "UHomeAudioSubsystem::Signal": [
+   158
+  ],
+  "UHomeAudioSubsystem::Handle": [
+   163
+  ],
+  "UHomeAudioSubsystem::ChangeTrack": [
+   224
+  ],
+  "UHomeAudioSubsystem::PlayIteration": [
+   239
+  ],
+  "UHomeAudioSubsystem::MusicFinished": [
+   251
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/HomeDoorClearance.cpp": {
+  "UHomeDoorClearance::IsDoorSweepOccupied": [
+   49
+  ],
+  "UHomeDoorClearance::PlayDoorMotionSound": [
+   76
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/HomeHallPainting.cpp": {
+  "AHomeHallPainting::AHomeHallPainting": [
+   12
+  ],
+  "AHomeHallPainting::OnConstruction": [
+   25
+  ],
+  "AHomeHallPainting::BeginPlay": [
+   42
+  ],
+  "AHomeHallPainting::SetFallPosition": [
+   53
+  ],
+  "AHomeHallPainting::Tick": [
+   58
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/HomeHuntCinematics.cpp": {
+  "AHomeHuntDirector::GetHiddenCloset": [
+   63
+  ],
+  "AHomeHuntDirector::BeforeEnterCloset": [
+   68
+  ],
+  "AHomeHuntDirector::CanExitCloset": [
+   78
+  ],
+  "AHomeHuntDirector::SuppressQuestDialogue": [
+   83
+  ],
+  "AHomeHuntDirector::Marker": [
+   89
+  ],
+  "AHomeHuntDirector::PrepareKitchenScare": [
+   95
+  ],
+  "AHomeHuntDirector::StartKitchenScare": [
+   107
+  ],
+  "AHomeHuntDirector::StartCinematicDialogue": [
+   121
+  ],
+  "AHomeHuntDirector::StartLivingHunt": [
+   130
+  ],
+  "AHomeHuntDirector::StartFinalEscape": [
+   149
+  ],
+  "AHomeHuntDirector::StartGoodEnding": [
+   169
+  ],
+  "AHomeHuntDirector::StartBadEnding": [
+   186
+  ],
+  "AHomeHuntDirector::EndCinematicMonster": [
+   217
+  ],
+  "AHomeHuntDirector::SetFade": [
+   222
+  ],
+  "AHomeHuntDirector::SetEndingCover": [
+   227
+  ],
+  "AHomeHuntDirector::CameraAtPlayer": [
+   234
+  ],
+  "AHomeHuntDirector::SceneLights": [
+   249
+  ],
+  "AHomeHuntDirector::TickAdventureShot": [
+   321
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/HomeHuntDirector.cpp": {
+  "AHomeHuntDirector::AHomeHuntDirector": [
+   81
+  ],
+  "AHomeHuntDirector::BeginPlay": [
+   85
+  ],
+  "AHomeHuntDirector::EnsurePlayer": [
+   100
+  ],
+  "AHomeHuntDirector::SetPhase": [
+   116
+  ],
+  "AHomeHuntDirector::CanEnterSecondBedroom": [
+   135
+  ],
+  "AHomeHuntDirector::ShowHomeHint": [
+   140
+  ],
+  "AHomeHuntDirector::NotifyBreakerInteraction": [
+   144
+  ],
+  "AHomeHuntDirector::CaptureCheckpoint": [
+   152
+  ],
+  "AHomeHuntDirector::RestoreCheckpoint": [
+   177
+  ],
+  "AHomeHuntDirector::Hint": [
+   204
+  ],
+  "AHomeHuntDirector::UpdateHint": [
+   217
+  ],
+  "AHomeHuntDirector::RemoveHint": [
+   235
+  ],
+  "AHomeHuntDirector::SetLocked": [
+   240
+  ],
+  "AHomeHuntDirector::StartCamera": [
+   256
+  ],
+  "AHomeHuntDirector::UpdateCamera": [
+   263
+  ],
+  "AHomeHuntDirector::ReleaseCamera": [
+   278
+  ],
+  "AHomeHuntDirector::Flicker": [
+   286
+  ],
+  "AHomeHuntDirector::PlayFlickerSound": [
+   315
+  ],
+  "AHomeHuntDirector::CreateMonsterAt": [
+   319
+  ],
+  "AHomeHuntDirector::SpawnMonster": [
+   335
+  ],
+  "AHomeHuntDirector::StartEncounter": [
+   343
+  ],
+  "AHomeHuntDirector::Caught": [
+   352
+  ],
+  "AHomeHuntDirector::Escaped": [
+   376
+  ],
+  "AHomeHuntDirector::PaintDeath": [
+   385
+  ],
+  "AHomeHuntDirector::CanContinueAfterDeath": [
+   426
+  ],
+  "AHomeHuntDirector::ContinueFromBreaker": [
+   431
+  ],
+  "AHomeHuntDirector::CanStartClosetExit": [
+   437
+  ],
+  "AHomeHuntDirector::ClosetExitProgress": [
+   444
+  ],
+  "AHomeHuntDirector::Tick": [
+   450
+  ],
+  "AHomeHuntDirector::EndPlay": [
+   558
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/HomeHuntMonster.cpp": {
+  "AHomeHuntMonster::AHomeHuntMonster": [
+   114
+  ],
+  "AHomeHuntMonster::BeginPlay": [
+   124
+  ],
+  "AHomeHuntMonster::SetState": [
+   143
+  ],
+  "AHomeHuntMonster::IsEmerging": [
+   147
+  ],
+  "AHomeHuntMonster::IsReadyToChase": [
+   148
+  ],
+  "AHomeHuntMonster::PlayClip": [
+   149
+  ],
+  "AHomeHuntMonster::PlayEmergenceStage": [
+   161
+  ],
+  "AHomeHuntMonster::PlayMovementLoop": [
+   184
+  ],
+  "AHomeHuntMonster::AdvanceGait": [
+   196
+  ],
+  "AHomeHuntMonster::GroundSupportFoot": [
+   214
+  ],
+  "AHomeHuntMonster::PlanPoint": [
+   240
+  ],
+  "AHomeHuntMonster::RoomZoneAt": [
+   241
+  ],
+  "AHomeHuntMonster::RoomCenterAt": [
+   245
+  ],
+  "AHomeHuntMonster::SetUpTarget": [
+   255
+  ],
+  "AHomeHuntMonster::StartEmergence": [
+   284
+  ],
+  "AHomeHuntMonster::AllowedDoor": [
+   296
+  ],
+  "AHomeHuntMonster::DoorSeparatesPlayer": [
+   304
+  ],
+  "AHomeHuntMonster::Query": [
+   313
+  ],
+  "AHomeHuntMonster::ClearSegment": [
+   326
+  ],
+  "AHomeHuntMonster::BuildRoute": [
+   342
+  ],
+  "AHomeHuntMonster::Face": [
+   414
+  ],
+  "AHomeHuntMonster::WalkTo": [
+   419
+  ],
+  "AHomeHuntMonster::RestoreDoor": [
+   474
+  ],
+  "AHomeHuntMonster::UpdateDoor": [
+   484
+  ],
+  "AHomeHuntMonster::CanSeeTarget": [
+   526
+  ],
+  "AHomeHuntMonster::OnPlayersScreen": [
+   539
+  ],
+  "AHomeHuntMonster::BeginChase": [
+   564
+  ],
+  "AHomeHuntMonster::StartSearch": [
+   578
+  ],
+  "AHomeHuntMonster::ResumeHuntAfterHiding": [
+   604
+  ],
+  "AHomeHuntMonster::WitnessesEntry": [
+   609
+  ],
+  "AHomeHuntMonster::PursueWardrobe": [
+   616
+  ],
+  "AHomeHuntMonster::IsApproachingWitnessedWardrobe": [
+   647
+  ],
+  "AHomeHuntMonster::TryReachWitnessedWardrobe": [
+   652
+  ],
+  "AHomeHuntMonster::PrepareRunner": [
+   684
+  ],
+  "AHomeHuntMonster::BeginInPlace": [
+   694
+  ],
+  "AHomeHuntMonster::StageRush": [
+   701
+  ],
+  "AHomeHuntMonster::ConfineToLiving": [
+   714
+  ],
+  "AHomeHuntMonster::FadeSounds": [
+   724
+  ],
+  "AHomeHuntMonster::PlayEmergenceCall": [
+   729
+  ],
+  "AHomeHuntMonster::StageStep": [
+   733
+  ],
+  "AHomeHuntMonster::Dissolve": [
+   734
+  ],
+  "AHomeHuntMonster::PickSearchTarget": [
+   746
+  ],
+  "AHomeHuntMonster::InvestigateFurniture": [
+   794
+  ],
+  "AHomeHuntMonster::BeginLeaving": [
+   828
+  ],
+  "AHomeHuntMonster::PlayGrab": [
+   846
+  ],
+  "AHomeHuntMonster::PlayCaptureCall": [
+   855
+  ],
+  "AHomeHuntMonster::Emit": [
+   863
+  ],
+  "AHomeHuntMonster::Vocalize": [
+   885
+  ],
+  "AHomeHuntMonster::Footfall": [
+   912
+  ],
+  "AHomeHuntMonster::Depart": [
+   916
+  ],
+  "AHomeHuntMonster::Tick": [
+   922
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/HomeHuntScreen.cpp": {
+  "SHuntDeathScreen::Construct": [
+   60
+  ],
+  "SHuntDeathScreen::Update": [
+   93
+  ],
+  "SHuntDeathScreen::OnPaint": [
+   116
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/HomeLoading.cpp": {
+  "UHomeLoading::Begin": [
+   61
+  ],
+  "UHomeLoading::TickTravel": [
+   108
+  ],
+  "UHomeLoading::Close": [
+   131
+  ],
+  "UHomeLoading::Deinitialize": [
+   144
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/HomeMenu.cpp": {
+  "AHomeMenuMode::AHomeMenuMode": [
+   40
+  ],
+  "UHomeMenuSubsystem::DoesSupportWorldType": [
+   45
+  ],
+  "UHomeMenuSubsystem::ForWorld": [
+   49
+  ],
+  "UHomeMenuSubsystem::OnWorldBeginPlay": [
+   55
+  ],
+  "UHomeMenuSubsystem::FindControllers": [
+   78
+  ],
+  "UHomeMenuSubsystem::Tick": [
+   84
+  ],
+  "UHomeMenuSubsystem::PauseKey": [
+   105
+  ],
+  "UHomeMenuSubsystem::Show": [
+   139
+  ],
+  "UHomeMenuSubsystem::ResumePlay": [
+   167
+  ],
+  "UHomeMenuSubsystem::Back": [
+   186
+  ],
+  "UHomeMenuSubsystem::Travel": [
+   196
+  ],
+  "UHomeMenuSubsystem::RestoreAfterFailedTravel": [
+   210
+  ],
+  "UHomeMenuSubsystem::ReturnToMenu": [
+   217
+  ],
+  "UHomeMenuSubsystem::StartNewGame": [
+   222
+  ],
+  "UHomeMenuSubsystem::HasDeathCheckpoint": [
+   231
+  ],
+  "UHomeMenuSubsystem::ContinueGame": [
+   236
+  ],
+  "UHomeMenuSubsystem::Quit": [
+   253
+  ],
+  "UHomeMenuSubsystem::ApplySettings": [
+   259
+  ],
+  "UHomeMenuSubsystem::ApplyAudioSettings": [
+   266
+  ],
+  "UHomeMenuSubsystem::SetMaster": [
+   270
+  ],
+  "UHomeMenuSubsystem::SetMusicVolume": [
+   272
+  ],
+  "UHomeMenuSubsystem::SetEffectsVolume": [
+   274
+  ],
+  "UHomeMenuSubsystem::SetBrightness": [
+   276
+  ],
+  "UHomeMenuSubsystem::SetFrameLimit": [
+   278
+  ],
+  "UHomeMenuSubsystem::RestoreDefaultSettings": [
+   280
+  ],
+  "UHomeMenuSubsystem::SaveProfile": [
+   292
+  ],
+  "UHomeMenuSubsystem::Deinitialize": [
+   294
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/HomeMenuScreen.cpp": {
+  "SHomeMenu::Construct": [
+   140
+  ],
+  "SHomeMenu::Label": [
+   153
+  ],
+  "SHomeMenu::Action": [
+   159
+  ],
+  "SHomeMenu::Navigation": [
+   176
+  ],
+  "SHomeMenu::Settings": [
+   215
+  ],
+  "SHomeMenu::Credits": [
+   258
+  ],
+  "SHomeMenu::Refresh": [
+   273
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/HomeStoryDirector.cpp": {
+  "AHomeStoryDirector::AHomeStoryDirector": [
+   112
+  ],
+  "AHomeStoryDirector::BeginPlay": [
+   127
+  ],
+  "AHomeStoryDirector::PlayDialogue": [
+   142
+  ],
+  "AHomeStoryDirector::PlayPages": [
+   147
+  ],
+  "AHomeStoryDirector::SetActivePages": [
+   156
+  ],
+  "AHomeStoryDirector::PlayGoodIllustration": [
+   167
+  ],
+  "AHomeStoryDirector::TryStart": [
+   172
+  ],
+  "AHomeStoryDirector::LockPawn": [
+   233
+  ],
+  "AHomeStoryDirector::LoadNextLine": [
+   246
+  ],
+  "AHomeStoryDirector::Advance": [
+   280
+  ],
+  "AHomeStoryDirector::SetSkipHeld": [
+   287
+  ],
+  "AHomeStoryDirector::IsReadingPages": [
+   295
+  ],
+  "AHomeStoryDirector::UpdateControls": [
+   301
+  ],
+  "AHomeStoryDirector::DrawPanel": [
+   310
+  ],
+  "AHomeStoryDirector::BeginExit": [
+   316
+  ],
+  "AHomeStoryDirector::Tick": [
+   325
+  ],
+  "AHomeStoryDirector::AbortPages": [
+   437
+  ],
+  "AHomeStoryDirector::Finish": [
+   442
+  ],
+  "AHomeStoryDirector::EndPlay": [
+   468
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/SHomeAdventureScreen.cpp": {
+  "SHomeAdventureScreen::Construct": [
+   209
+  ],
+  "SHomeAdventureScreen::SetChoiceQuestion": [
+   219
+  ],
+  "SHomeAdventureScreen::HideChoiceQuestion": [
+   230
+  ],
+  "SHomeAdventureScreen::OnPaint": [
+   234
+  ],
+  "SHomeAdventureScreen::HitButton": [
+   314
+  ],
+  "SHomeAdventureScreen::OnMouseMove": [
+   323
+  ],
+  "SHomeAdventureScreen::OnMouseButtonDown": [
+   324
+  ],
+  "SHomeAdventureScreen::OnMouseButtonDoubleClick": [
+   335
+  ],
+  "SHomeAdventureScreen::OnMouseButtonUp": [
+   341
+  ],
+  "SHomeAdventureScreen::OnKeyDown": [
+   353
+  ]
+ },
+ "08 复刻数据/Plugins/HomeStory/Source/HomeStory/Private/SHomeStoryOverlay.cpp": {
+  "SHomeStoryOverlay::Construct": [
+   16
+  ],
+  "SHomeStoryOverlay::SetIllustration": [
+   43
+  ],
+  "SHomeStoryOverlay::SetNarration": [
+   56
+  ],
+  "SHomeStoryOverlay::SetDustTime": [
+   63
+  ],
+  "SHomeStoryOverlay::SetBlackout": [
+   69
+  ],
+  "SHomeStoryOverlay::SetPageCue": [
+   79
+  ],
+  "SHomeStoryOverlay::SetControls": [
+   85
+  ],
+  "SHomeStoryOverlay::SetDialogue": [
+   96
+  ],
+  "SHomeStoryOverlay::GetPanelTop": [
+   133
+  ],
+  "SHomeStoryOverlay::ControlScale": [
+   138
+  ],
+  "SHomeStoryOverlay::OnArrangeChildren": [
+   143
+  ],
+  "SHomeStoryOverlay::PaintHeader": [
+   161
+  ],
+  "SHomeStoryOverlay::OnPaint": [
+   232
+  ]
+ }
+}

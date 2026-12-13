@@ -1,0 +1,17 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "1.0",
+    "FriendlyName": "Home Story",
+    "Description": "In-game dialogue presentation for Home Escape.",
+    "Category": "Gameplay",
+    "EnabledByDefault": false,
+    "CanContainContent": false,
+    "Modules": [
+        {
+            "Name": "HomeStory",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ]
+}

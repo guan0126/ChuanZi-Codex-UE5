@@ -1,0 +1,5 @@
+# Preserve the original bytes checked by 08/ integrity.json on every platform.
+* -text
+*.zip binary
+*.png binary
+*.jpg binary

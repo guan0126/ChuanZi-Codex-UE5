@@ -1,0 +1,160 @@
+{
+ "M_Iron_91f67a9c": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_TelevisionPhosphor": [
+  [
+   "Custom",
+   "M_TelevisionPhosphor_0.hlsl"
+  ]
+ ],
+ "M_FoundObjects_Home": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_HP_Emissive_Home": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_HP_Glass_Home": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_HP_KeyLabel_Home": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_HP_Label_Home": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_HP_LCD_Home": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_HP_LCDText_Home": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_HP_Surface_Home": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_TelevisionPhosphor_Home": [
+  [
+   "Custom",
+   "M_TelevisionPhosphor_0.hlsl"
+  ],
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_HomePixelResolve": [
+  [
+   "Resolve room colour and foreground coverage into pixel art",
+   "M_HomePixelResolve_0.hlsl"
+  ]
+ ],
+ "M_HomePixelSight": [
+  [
+   "Public halls, junctions, door previews and room reveal",
+   "M_HomePixelSight_0.hlsl"
+  ]
+ ],
+ "M_HomeWallCoverage": [
+  [
+   "Resolve foreground wall coverage at raster resolution",
+   "M_HomeWallCoverage_0.hlsl"
+  ]
+ ],
+ "M_Brass_76b55792": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_Cream_e431f97f": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_GLTF_84c626e7": [
+  [
+   "GetMtlDefTangentFrame",
+   "M_GLTF_84c626e7_0.hlsl"
+  ],
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_Honey_ede9de46": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_OpaqueMaster_37a283dd": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_Panel_d119304a": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_Plum_d8c6c38b": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_Runner_591b5ebd": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_Screen_3a4ac2c8": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_Walnut_1a338d98": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ],
+ "M_Weave_72838057": [
+  [
+   "Home foreground opacity",
+   "M_Iron_91f67a9c_0.hlsl"
+  ]
+ ]
+}

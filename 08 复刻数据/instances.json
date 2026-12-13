@@ -1,0 +1,786 @@
+{
+ "BP_HomeStoryDirector_C_0": {
+  "DefaultSceneRoot": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.BP_HomeStoryDirector_C_0.DefaultSceneRoot",
+  "Illustration": "<HomeIllustration.NONE: 0>",
+  "Lines": [
+   "串子杀人魔？",
+   "我才不信呢，继续在网上开串！",
+   "敢说鸣潮nb？我看你是想直面雷霆的威光了",
+   "明年Chovy真的会不一样了",
+   "KSKBL？真的假的",
+   "！——！——",
+   "什么声音？"
+  ],
+  "OpeningGlassSound": "/Game/HearthHouse/Audio/Adventure/S_Glass.S_Glass",
+  "Presentation": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.BP_HomeStoryDirector_C_0.AdventureUI",
+  "Tags": [],
+  "TypingSound": "/Game/HearthHouse/Audio/S_HomeDialogueType.S_HomeDialogueType",
+  "comp_DefaultSceneRoot": {
+   "relative_location": [
+    -1228.07531,
+    -1052.61475,
+    97.0
+   ],
+   "relative_rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "absolute_rotation": false
+  },
+  "comp_BillboardComponent_1": {
+   "relative_location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "absolute_rotation": false
+  },
+  "BottomOpacity": 1.0,
+  "FontSize": 30.0,
+  "GoodEndingLines": [
+   "我究竟睡了有多久",
+   "这一切都结束了吗",
+   "仿佛之前的一切都是一场永无止境的噩梦",
+   "我以后还是文明上网吧"
+  ],
+  "IllustrationFadeSeconds": 1.45,
+  "InteractionMouseIconSize": 50.0,
+  "LineIndex": -1,
+  "OpeningFadeSeconds": 1.8,
+  "PanelHeight": 0.3,
+  "PrologueLines": [
+   "在网络上流传着一个都市传说",
+   "当有人在网上疯狂乱串，在不同群体之间相互引战",
+   "串子杀人魔就会找上他",
+   "除非他能幡然醒悟",
+   "否则会被串子杀人魔带入无尽的梦魇中"
+  ],
+  "RevealedCharacters": 0,
+  "SecondsPerCharacter": 0.08,
+  "SkipHoldSeconds": 0.8,
+  "Stage": "<HomeDialogueStage.IDLE: 0>",
+  "SubtitlePosition": "(X=0.120000,Y=0.430000)",
+  "TopOpacity": 0.3,
+  "bPlayOnBeginPlay": true
+ },
+ "BP_HomeHuntDirector_C_0": {
+  "DefaultSceneRoot": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.BP_HomeHuntDirector_C_0.DefaultSceneRoot",
+  "FlickerLight": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.PointLight_9",
+  "GrabGhostOpacity": 0.47,
+  "KitchenScareSound": "/Game/HearthHouse/Audio/Adventure/S_JumpScare.S_JumpScare",
+  "MonsterClass": "/Game/HearthHouse/Blueprints/BP_HomeHuntMonster.BP_HomeHuntMonster_C",
+  "Phase": "<HomeHuntPhase.WAITING: 0>",
+  "PlayerBiteAnim": "/Game/HearthHouse/Motion/A_HomeVictimBite.A_HomeVictimBite",
+  "PlayerDeathAnim": "/Game/HearthHouse/Motion/A_HomeVictimDeath.A_HomeVictimDeath",
+  "PlayerGrabAnim": "/Game/HearthHouse/Motion/A_HomeVictimGrab.A_HomeVictimGrab",
+  "SpawnPoint": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TargetPoint_11",
+  "Tags": [],
+  "TriggerExtent": "(X=120.000000,Y=40.000000)",
+  "TriggerPoint": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TargetPoint_10",
+  "comp_DefaultSceneRoot": {
+   "relative_location": [
+    -236.23511,
+    -207.6146,
+    1.0
+   ],
+   "relative_rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "absolute_rotation": false
+  },
+  "comp_BillboardComponent_1": {
+   "relative_location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "absolute_rotation": false
+  },
+  "ClosetExitHoldSeconds": 1.0
+ },
+ "HomeAdventureDirector_0": {
+  "FuseInstallSound": "/Game/HearthHouse/Audio/Adventure/S_FuseInstall.S_FuseInstall",
+  "Items": [],
+  "LighterClass": "/Game/HearthHouse/Blueprints/BP_HomeLighter.BP_HomeLighter_C",
+  "LightsOffSound": "/Game/HearthHouse/Audio/Adventure/S_LightsOff.S_LightsOff",
+  "Quest": "<HomeQuest.OPENING: 0>",
+  "Tags": [],
+  "bLightOn": false
+ },
+ "BP_LivingPursuitSpawnPoint_C_0": {
+  "ArrowComponent": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.BP_LivingPursuitSpawnPoint_C_0.Arrow",
+  "SpriteComponent": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.BP_LivingPursuitSpawnPoint_C_0.Sprite",
+  "Tags": [
+   "HomeLivingPursuitSpawn"
+  ],
+  "comp_SceneComp": {
+   "relative_location": [
+    589.31031,
+    241.58096,
+    2.0
+   ],
+   "relative_rotation": [
+    0.0,
+    -102.21478,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "absolute_rotation": false
+  },
+  "comp_Sprite": {
+   "relative_location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "absolute_rotation": false
+  },
+  "comp_Arrow": {
+   "relative_location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "absolute_rotation": false
+  }
+ },
+ "BP_LivingJumpScarePoint_C_0": {
+  "ArrowComponent": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.BP_LivingJumpScarePoint_C_0.Arrow",
+  "SpriteComponent": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.BP_LivingJumpScarePoint_C_0.Sprite",
+  "Tags": [
+   "HomeKitchenJumpScare"
+  ],
+  "comp_SceneComp": {
+   "relative_location": [
+    485.08972,
+    65.4413,
+    2.0
+   ],
+   "relative_rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "absolute_rotation": false
+  },
+  "comp_Sprite": {
+   "relative_location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "absolute_rotation": false
+  },
+  "comp_Arrow": {
+   "relative_location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "absolute_rotation": false
+  },
+  "RushSpeed": 750.0
+ },
+ "BP_FallingHallPainting_C_0": {
+  "Frame": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.BP_FallingHallPainting_C_0.Painting",
+  "PaintingWidth": 63.0,
+  "Tags": [
+   "HomeHallPainting"
+  ],
+  "TriggerDepth": 242.0,
+  "TriggerHalfWidth": 115.0,
+  "comp_WallMount": {
+   "relative_location": [
+    -113.74078,
+    44.00153,
+    145.0
+   ],
+   "relative_rotation": [
+    0.0,
+    -115.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "absolute_rotation": false
+  },
+  "comp_FallingFrame": {
+   "relative_location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "absolute_rotation": false
+  },
+  "comp_Painting": {
+   "relative_location": [
+    -3.12655,
+    0.0,
+    -121.23201
+   ],
+   "relative_rotation": [
+    -0.0,
+    -90.0,
+    -0.0
+   ],
+   "relative_scale3d": [
+    0.78164,
+    0.78164,
+    0.78164
+   ],
+   "absolute_rotation": false
+  }
+ },
+ "BP_player_C_0": {
+  "AlphaBedDoor": 0.0,
+  "AlphaBedLock": 0.0,
+  "AlphaEscapeDoor": 0.0,
+  "AlphaLivingDoor": 0.0,
+  "AlphaPowerDoor": 0.0,
+  "AlphaStoreLock": 0.0,
+  "AreaID": 1,
+  "Blend": 0.0,
+  "CameraDistance": 600.0,
+  "Candidate": 0,
+  "CapsuleComponent": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.BP_player_C_0.CollisionCylinder",
+  "CarryFuse": false,
+  "CarryKey": false,
+  "CharacterMovement": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.BP_player_C_0.CharMoveComp",
+  "ClearSecondsBedDoor": 0.0,
+  "ClearSecondsBedLock": 0.0,
+  "ClearSecondsEscapeDoor": 0.0,
+  "ClearSecondsLivingDoor": 0.0,
+  "ClearSecondsPowerDoor": 0.0,
+  "ClearSecondsStoreLock": 0.0,
+  "ClickHeld": false,
+  "Closest": 0.0,
+  "DoorLeafBedDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_284",
+  "DoorLeafBedLock": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_305",
+  "DoorLeafEscapeDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_347",
+  "DoorLeafLivingDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_291",
+  "DoorLeafOtherLivingDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_298",
+  "DoorLeafOtherPowerDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_340",
+  "DoorLeafPowerDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_333",
+  "DoorLeafStoreLock": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_312",
+  "DoorYieldBedDoor": false,
+  "DoorYieldBedLock": false,
+  "DoorYieldEscapeDoor": false,
+  "DoorYieldLivingDoor": false,
+  "DoorYieldPowerDoor": false,
+  "DoorYieldStoreLock": false,
+  "DoorwayBedDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TriggerBox_0",
+  "DoorwayBedLock": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TriggerBox_2",
+  "DoorwayEscapeDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TriggerBox_5",
+  "DoorwayLivingDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TriggerBox_1",
+  "DoorwayPowerDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TriggerBox_4",
+  "DoorwayStoreLock": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TriggerBox_3",
+  "Escaped": false,
+  "ExitX": 0.0,
+  "ExitY": 0.0,
+  "ExitZ": 0.0,
+  "FixedCameraArm": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.BP_player_C_0.FixedCameraArm",
+  "FuseTaken": false,
+  "Gait": -1,
+  "HingeBedDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TargetPoint_0",
+  "HingeBedLock": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TargetPoint_3",
+  "HingeEscapeDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TargetPoint_9",
+  "HingeLivingDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TargetPoint_1",
+  "HingePowerDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TargetPoint_7",
+  "HingeStoreLock": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TargetPoint_4",
+  "HomeCurrentMask": 1,
+  "HomeDecor001": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_354",
+  "HomeDecor002": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_356",
+  "HomeDecor003": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_357",
+  "HomeDecor004": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_359",
+  "HomeDecor005": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_360",
+  "HomeDecor006": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_362",
+  "HomeDecor007": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_363",
+  "HomeDecor008": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_365",
+  "HomeDecor009": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_366",
+  "HomeDecor010": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_368",
+  "HomeDecor011": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_370",
+  "HomeDecor012": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_372",
+  "HomeDecor013": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_373",
+  "HomeDecor014": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_375",
+  "HomeDecor015": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_376",
+  "HomeDecor016": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_377",
+  "HomeDecor017": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_378",
+  "HomeDecor018": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_379",
+  "HomeDecor019": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_380",
+  "HomeDecor020": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_382",
+  "HomeDecor021": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_385",
+  "HomeDecor022": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_386",
+  "HomeDecor023": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_387",
+  "HomeDecor024": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_388",
+  "HomeDecor025": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_389",
+  "HomeDecor026": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_390",
+  "HomeDecor027": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_391",
+  "HomeDecor028": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_392",
+  "HomeDecor029": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_393",
+  "HomeDecor030": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_394",
+  "HomeDecor031": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_396",
+  "HomeDecor032": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_398",
+  "HomeDecor033": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_399",
+  "HomeDecor034": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_400",
+  "HomeDecor035": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_402",
+  "HomeDecor036": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_403",
+  "HomeDecor037": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_404",
+  "HomeDecor038": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_405",
+  "HomeDecor039": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_406",
+  "HomeDecor040": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_407",
+  "HomeDecor041": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_409",
+  "HomeDecor042": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_410",
+  "HomeDecor043": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_411",
+  "HomeDecor044": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_412",
+  "HomeDecor045": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_413",
+  "HomeDecor046": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_414",
+  "HomeDecor047": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_416",
+  "HomeDecor048": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_417",
+  "HomeDecor049": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_418",
+  "HomeDecor050": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_419",
+  "HomeDecor051": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_420",
+  "HomeDecor052": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_421",
+  "HomeDecor053": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_423",
+  "HomeDecor054": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_424",
+  "HomeDecor055": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_425",
+  "HomeDecor056": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_426",
+  "HomeDecor057": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_427",
+  "HomeDecor058": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_428",
+  "HomeDecor059": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_430",
+  "HomeDecor060": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_431",
+  "HomeDecor061": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_432",
+  "HomeDecor062": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_434",
+  "HomeDecor063": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_436",
+  "HomeDecor064": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_438",
+  "HomeDecor065": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_440",
+  "HomeDecor066": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_441",
+  "HomeDecor067": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_442",
+  "HomeDecor068": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_443",
+  "HomeDecor069": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_444",
+  "HomeDecor070": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_445",
+  "HomeDecor071": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_446",
+  "HomeDecor072": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_447",
+  "HomeDecor073": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_449",
+  "HomeDecor074": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_450",
+  "HomeDecor075": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_451",
+  "HomeDecor076": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_452",
+  "HomeDecor077": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_453",
+  "HomeDecor078": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_458",
+  "HomeDecor079": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_459",
+  "HomeDecor080": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_460",
+  "HomeDecor081": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_461",
+  "HomeDecor082": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_462",
+  "HomeDecor083": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_463",
+  "HomeDecor084": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_464",
+  "HomeDecor085": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_465",
+  "HomeDecor086": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_466",
+  "HomeDecor087": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_467",
+  "HomeDecor088": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_468",
+  "HomeDecor089": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_469",
+  "HomeDecor090": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_470",
+  "HomeDecor091": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_471",
+  "HomeDecor092": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_472",
+  "HomeDecor093": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_473",
+  "HomeDecor094": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_474",
+  "HomeDecor095": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_475",
+  "HomeDecor096": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_476",
+  "HomeDecor097": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_477",
+  "HomeDecor098": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_478",
+  "HomeDecor099": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_479",
+  "HomeDecor100": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_480",
+  "HomeDecor101": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_481",
+  "HomeDecor102": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_482",
+  "HomeDecor103": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_483",
+  "HomeDecor104": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_484",
+  "HomeDecor105": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_485",
+  "HomeDecor106": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_486",
+  "HomeDecor107": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_487",
+  "HomeDecor108": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_488",
+  "HomeDecor109": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_489",
+  "HomeDecor110": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_490",
+  "HomeDecor111": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_491",
+  "HomeDecor112": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_492",
+  "HomeDecor113": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_493",
+  "HomeDecor114": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_494",
+  "HomeDecor115": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_495",
+  "HomeDecor116": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_496",
+  "HomeDecor117": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_497",
+  "HomeDecor118": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_498",
+  "HomeDecor119": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_499",
+  "HomeDecor120": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_500",
+  "HomeDecor121": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_501",
+  "HomeDecor122": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_502",
+  "HomeDecor123": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_503",
+  "HomeDecor124": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_504",
+  "HomeDecor125": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_505",
+  "HomeDecor126": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_506",
+  "HomeDecor127": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_507",
+  "HomeDecor128": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_508",
+  "HomeDecor129": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_509",
+  "HomeDecor130": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_510",
+  "HomeDecor131": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_511",
+  "HomeDecor132": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_512",
+  "HomeDecor133": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_513",
+  "HomeDecor134": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_514",
+  "HomeDecor135": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_515",
+  "HomeDecor136": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_516",
+  "HomeDecor137": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_517",
+  "HomeDecor138": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_518",
+  "HomeDecor139": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_519",
+  "HomeDecor140": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_520",
+  "HomeDecor141": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_521",
+  "HomeDecor142": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_522",
+  "HomeDecor143": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_523",
+  "HomeDecor144": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_524",
+  "HomeDecor145": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_525",
+  "HomeDecor146": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_526",
+  "HomeDecor147": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_527",
+  "HomeDecor148": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_528",
+  "HomeDecor149": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_529",
+  "HomeDecor150": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_530",
+  "HomeDecor151": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_531",
+  "HomeDecor152": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_532",
+  "HomeDecor153": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_533",
+  "HomeDecor154": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_534",
+  "HomeDecor155": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_535",
+  "HomeDecor156": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_536",
+  "HomeDecor157": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_537",
+  "HomeDecor158": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_538",
+  "HomeDecor159": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_539",
+  "HomeDecor160": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_540",
+  "HomeDecor161": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_541",
+  "HomeDecor162": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_542",
+  "HomeDecor163": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_543",
+  "HomeDecor164": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_544",
+  "HomeDecor165": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_545",
+  "HomeDecor166": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_546",
+  "HomeDecor167": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_547",
+  "HomeDecor168": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_548",
+  "HomeDecor169": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_549",
+  "HomeDecor170": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_550",
+  "HomeDecor171": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_551",
+  "HomeDecor172": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_552",
+  "HomeDecor173": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_553",
+  "HomeDecor174": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_554",
+  "HomeDecor175": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_555",
+  "HomeDecor176": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_556",
+  "HomeDecor177": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_557",
+  "HomeDecor178": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_558",
+  "HomeDecor179": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_559",
+  "HomeDecor180": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_560",
+  "HomeDecor181": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_561",
+  "HomeDecor182": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_562",
+  "HomeDecor183": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_563",
+  "HomeDecor184": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_564",
+  "HomeDecor185": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_565",
+  "HomeDecor186": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_566",
+  "HomeDecor187": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_567",
+  "HomeDecor188": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_568",
+  "HomeDecor189": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_569",
+  "HomeDecor190": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_570",
+  "HomeDecor191": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_571",
+  "HomeDecor192": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_572",
+  "HomeDecor193": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_573",
+  "HomeDecor194": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_574",
+  "HomeDecor195": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_575",
+  "HomeDecor196": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_576",
+  "HomeDecor197": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_577",
+  "HomeDecor198": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_578",
+  "HomeDecor199": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_579",
+  "HomeDecor200": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_580",
+  "HomeDecor201": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_581",
+  "HomeDecor202": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_582",
+  "HomeDecor203": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_583",
+  "HomeDecor204": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_584",
+  "HomeDecor205": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_585",
+  "HomeDecor206": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_586",
+  "HomeDecor207": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_587",
+  "HomeDecor208": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_588",
+  "HomeDecor209": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_589",
+  "HomeDecor210": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_590",
+  "HomeDecor211": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_591",
+  "HomeDecorHidden0": false,
+  "HomeDecorHidden1": false,
+  "HomeDecorHidden2": false,
+  "HomeDecorHidden3": false,
+  "HomeDecorHidden4": false,
+  "HomeDecorHidden5": false,
+  "HomeDoorCloseSound": "/Game/door_voice/door02.door02",
+  "HomeDoorOpenSound": "/Game/door_voice/door01.door01",
+  "HomeLastMask": 1,
+  "HomeNextZone": 1,
+  "HomeRoomKeyboard": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_374",
+  "HomeSightZone": 1,
+  "HomeViewBlend": 1.0,
+  "InHiding": false,
+  "InventoryBottomOffset": 44.0,
+  "InventoryOffsetX": 0.0,
+  "InventorySlotGap": 22.0,
+  "InventorySlotSize": 110.0,
+  "KeyModel": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.StaticMeshActor_384",
+  "KeyTaken": false,
+  "LastWoodStepIndex": -1,
+  "LighterRadius": 600.0,
+  "MapX": 0.0,
+  "MapY": 0.0,
+  "Mesh": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.BP_player_C_0.CharacterMesh0",
+  "MessageCode": 0,
+  "MessageUntil": 0.0,
+  "OpenBedDoor": false,
+  "OpenBedLock": false,
+  "OpenEscapeDoor": false,
+  "OpenLivingDoor": false,
+  "OpenPowerDoor": false,
+  "OpenStoreLock": false,
+  "OtherLivingDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TargetPoint_2",
+  "OtherPowerDoor": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.TargetPoint_8",
+  "PowerLamp": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.PointLight_14",
+  "PowerOn": false,
+  "PreviousArea": 1,
+  "RoomCamera": "/Game/HearthHouse/Maps/L_HomeEscape.L_HomeEscape:PersistentLevel.BP_player_C_0.RoomCamera",
+  "RunSpeed": 280.0,
+  "StoreUnlocked": false,
+  "SwingBedDoor": 1.0,
+  "SwingBedLock": 1.0,
+  "SwingEscapeDoor": 1.0,
+  "SwingLivingDoor": 1.0,
+  "SwingPowerDoor": 1.0,
+  "SwingStoreLock": 1.0,
+  "Tags": [
+   "HomeLayoutWideV1",
+   "HomeEscapeInteriorCorridors30"
+  ],
+  "TravelTurnRate": 0.0,
+  "VisitedKitchen": false,
+  "VisitedLiving": false,
+  "WalkSpeed": 180.0,
+  "WoodStepDistance": 0.0,
+  "WoodStepSounds": [
+   "/Game/HearthHouse/Audio/Wood/S_WoodStep_0.S_WoodStep_0",
+   "/Game/HearthHouse/Audio/Wood/S_WoodStep_1.S_WoodStep_1",
+   "/Game/HearthHouse/Audio/Wood/S_WoodStep_2.S_WoodStep_2",
+   "/Game/HearthHouse/Audio/Wood/S_WoodStep_3.S_WoodStep_3",
+   "/Game/HearthHouse/Audio/Wood/S_WoodStep_4.S_WoodStep_4",
+   "/Game/HearthHouse/Audio/Wood/S_WoodStep_5.S_WoodStep_5",
+   "/Game/HearthHouse/Audio/Wood/S_WoodStep_6.S_WoodStep_6",
+   "/Game/HearthHouse/Audio/Wood/S_WoodStep_7.S_WoodStep_7",
+   "/Game/HearthHouse/Audio/Wood/S_WoodStep_8.S_WoodStep_8"
+  ],
+  "bHomeHuntVictimAnimation": false,
+  "bHomeStoryInputLocked": false,
+  "bUseControllerRotationYaw": true,
+  "comp_CollisionCylinder": {
+   "relative_location": [
+    -1228.07531,
+    -1052.61475,
+    97.0
+   ],
+   "relative_rotation": [
+    0.0,
+    -115.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "capsule_radius": 33.0,
+   "capsule_half_height": 84.0,
+   "absolute_rotation": false
+  },
+  "comp_Arrow": {
+   "relative_location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "absolute_rotation": false
+  },
+  "comp_CharMoveComp": {
+   "max_walk_speed": 180.0,
+   "max_acceleration": 2048.0,
+   "braking_deceleration_walking": 2200.0,
+   "max_step_height": 45.0,
+   "gravity_scale": 1.0
+  },
+  "comp_CharacterMesh0": {
+   "relative_location": [
+    0.0,
+    0.0,
+    -84.0
+   ],
+   "relative_rotation": [
+    -0.0,
+    -90.0,
+    -0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "skeletal_mesh_asset": "/Game/HearthHouse/Characters/DrifterPS1/SK_Drifter_Player.SK_Drifter_Player",
+   "animation_mode": "<AnimationMode.ANIMATION_BLUEPRINT: 0>",
+   "anim_class": null,
+   "absolute_rotation": false
+  },
+  "comp_RoomCamera": {
+   "relative_location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "projection_mode": "<CameraProjectionMode.ORTHOGRAPHIC: 1>",
+   "ortho_width": 665.280029,
+   "ortho_near_clip_plane": -600.0,
+   "ortho_far_clip_plane": 10000.0,
+   "absolute_rotation": false
+  },
+  "comp_FixedCameraArm": {
+   "relative_location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "relative_rotation": [
+    -35.26439,
+    45.0,
+    0.0
+   ],
+   "relative_scale3d": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "target_arm_length": 600.0,
+   "do_collision_test": false,
+   "target_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "socket_offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "absolute_rotation": true
+  }
+ }
+}

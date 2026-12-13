@@ -1,0 +1,36 @@
+{
+ "volume": {
+  "enabled": true,
+  "priority": 0.0,
+  "blend_radius": 100.0,
+  "blend_weight": 1.0,
+  "unbound": true
+ },
+ "settings": {
+  "override_auto_exposure_bias": true,
+  "override_auto_exposure_max_brightness": true,
+  "override_auto_exposure_min_brightness": true,
+  "override_color_gamma_shadows": true
+ },
+ "values": {
+  "auto_exposure_bias": -0.6,
+  "auto_exposure_max_brightness": 1.0,
+  "auto_exposure_min_brightness": 1.0,
+  "color_gamma_shadows": "(X=1.000000,Y=1.000000,Z=1.000000,W=1.130000)",
+  "weighted_blendables": "(Array=((Weight=1.000000,Object=\"/Script/Engine.Material'/Game/HearthHouse/Art/M_HomePixelSight.M_HomePixelSight'\"),(Weight=1.000000,Object=\"/Script/Engine.Material'/Game/HearthHouse/Art/M_HomeWallCoverage.M_HomeWallCoverage'\"),(Weight=1.000000,Object=\"/Script/Engine.Material'/Game/HearthHouse/Art/M_HomePixelResolve.M_HomePixelResolve'\")))"
+ },
+ "blend": [
+  [
+   1.0,
+   "/Game/HearthHouse/Art/M_HomePixelSight.M_HomePixelSight"
+  ],
+  [
+   1.0,
+   "/Game/HearthHouse/Art/M_HomeWallCoverage.M_HomeWallCoverage"
+  ],
+  [
+   1.0,
+   "/Game/HearthHouse/Art/M_HomePixelResolve.M_HomePixelResolve"
+  ]
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "post": {
+  "auto_exposure_method": "<AutoExposureMethod.AEM_HISTOGRAM: 0>",
+  "auto_exposure_bias": -0.6,
+  "auto_exposure_min_brightness": 1.0,
+  "auto_exposure_max_brightness": 1.0,
+  "bloom_intensity": 0.675,
+  "vignette_intensity": 0.4,
+  "motion_blur_amount": 0.5,
+  "color_gain": "(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000)",
+  "color_gamma": "(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000)",
+  "color_saturation": "(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000)",
+  "film_toe": 0.55,
+  "film_slope": 0.88,
+  "film_shoulder": 0.26,
+  "indirect_lighting_intensity": 1.0,
+  "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.LUMEN: 1>",
+  "reflection_method": "<ReflectionMethod.LUMEN: 1>",
+  "override_auto_exposure_method": false,
+  "override_auto_exposure_bias": true,
+  "override_auto_exposure_min_brightness": true,
+  "override_auto_exposure_max_brightness": true,
+  "override_bloom_intensity": false,
+  "override_vignette_intensity": false,
+  "override_motion_blur_amount": false,
+  "override_color_gain": false,
+  "override_color_gamma": false,
+  "override_color_saturation": false,
+  "override_film_toe": false,
+  "override_film_slope": false,
+  "override_film_shoulder": false,
+  "override_indirect_lighting_intensity": false,
+  "override_dynamic_global_illumination_method": false,
+  "override_reflection_method": false
+ },
+ "M_ComputerPicture": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_ComputerShell": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_FoundObjects": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": true
+ },
+ "M_TelevisionPhosphor": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_FoundObjects_Home": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": true
+ },
+ "M_HP_Emissive_Home": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_HP_Glass_Home": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_TRANSLUCENT: 2>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_HP_KeyLabel_Home": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_HP_Label_Home": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_HP_LCD_Home": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_HP_LCDText_Home": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_HP_Surface_Home": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_TelevisionPhosphor_Home": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Brass": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Cream": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_HomePixelResolve": {
+  "material_domain": "<MaterialDomain.MD_POST_PROCESS: 4>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 1,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false,
+  "pins": []
+ },
+ "M_HomePixelSight": {
+  "material_domain": "<MaterialDomain.MD_POST_PROCESS: 4>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false,
+  "pins": []
+ },
+ "M_HomeWallCoverage": {
+  "material_domain": "<MaterialDomain.MD_POST_PROCESS: 4>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_DOF: 1>",
+  "blendable_priority": 1,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false,
+  "pins": []
+ },
+ "M_Honey": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Iron": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Panel": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Plum": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Runner": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Screen": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Walnut": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Weave": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "params": {
+  "scalar_parameters": [
+   "(DefaultValue=1.000000,ParameterName=\"Room\",Id=3E6439954D24D4CEA8A497B7D69B7C9A)",
+   "(DefaultValue=1.000000,ParameterName=\"Previous\",Id=0078824746F7AD2E20E22C99C1D51BC8)",
+   "(DefaultValue=1.000000,ParameterName=\"Blend\",Id=21E464AE491A93A2D8ABE4B65B401BA2)",
+   "(DefaultValue=0.000000,ParameterName=\"EyeX\",Id=C812CC4A49D087A0F670B0A4BC9D751E)",
+   "(DefaultValue=0.000000,ParameterName=\"EyeY\",Id=119EBD9D47E55ADFBDFD429C79516348)",
+   "(DefaultValue=0.000000,ParameterName=\"FaceX\",Id=60CC1708472882361F4E91A3805E3307)",
+   "(DefaultValue=0.000000,ParameterName=\"FaceY\",Id=286A06904CC1D7F80CE705AFD16FCF11)",
+   "(DefaultValue=0.000000,ParameterName=\"BedDoor\",Id=5509E6B7492BE698F46B08B5C30F0206)",
+   "(DefaultValue=0.000000,ParameterName=\"LivingDoor\",Id=B91AAEBA452731313A1BA4A50E0A2ADC)",
+   "(DefaultValue=0.000000,ParameterName=\"BedLock\",Id=2F951DEE4C033412D3B84189AF0E8203)",
+   "(DefaultValue=0.000000,ParameterName=\"StoreLock\",Id=6CDE2FC84FC4DBABCFE4D18F6512E2A0)",
+   "(DefaultValue=0.000000,ParameterName=\"PowerDoor\",Id=F2414C9F445CBEAE35E3549A109E6861)",
+   "(DefaultValue=0.000000,ParameterName=\"EscapeDoor\",Id=E572ACE94719A0552CD3288D9DE3C01C)",
+   "(DefaultValue=1.000000,ParameterName=\"HomeVisibleMask\",Id=A2B91B9447C838CD74ED83996978F6BB)",
+   "(DefaultValue=1.000000,ParameterName=\"HomePreviousMask\",Id=5D74B3FE483D4A2F9FD56B92FABF0807)",
+   "(DefaultValue=1.000000,ParameterName=\"HomeSightBlend\",Id=9C918659486D7C8FD77DF788DD47B466)"
+  ],
+  "vector_parameters": []
+ },
+ "M_Brass_76b55792": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Cream_e431f97f": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_GLTF_84c626e7": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Honey_ede9de46": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Iron_91f67a9c": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false,
+  "pins": [
+   {
+    "parameter_name": "HomeScope",
+    "default_value": 0.0,
+    "use_custom_primitive_data": true,
+    "primitive_data_index": 24
+   },
+   {
+    "parameter_name": "HomeOpenPart",
+    "default_value": 0.0,
+    "use_custom_primitive_data": true,
+    "primitive_data_index": 25
+   },
+   {
+    "parameter_name": "HomeOwnership",
+    "default_value": 0.0,
+    "use_custom_primitive_data": true,
+    "primitive_data_index": 26
+   }
+  ]
+ },
+ "M_OpaqueMaster_37a283dd": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Panel_d119304a": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Plum_d8c6c38b": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Runner_591b5ebd": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Screen_3a4ac2c8": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Walnut_1a338d98": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ },
+ "M_Weave_72838057": {
+  "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "blendable_location": "<BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING: 0>",
+  "blendable_priority": 0,
+  "opacity_mask_clip_value": 0.3333,
+  "two_sided": false
+ }
+}

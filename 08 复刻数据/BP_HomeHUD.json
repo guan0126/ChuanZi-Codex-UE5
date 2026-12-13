@@ -1,0 +1,2281 @@
+{
+ "UserConstructionScript": {
+  "K2Node_FunctionEntry_0": [
+   "Construction Script",
+   {}
+  ]
+ },
+ "Bag": {
+  "K2Node_FunctionEntry_0": [
+   "Bag",
+   {}
+  ]
+ },
+ "Prompts": {
+  "K2Node_FunctionEntry_0": [
+   "Prompts",
+   {}
+  ],
+  "K2Node_VariableGet_57": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_58": [
+   "Get bHomeStoryInputLocked",
+   {
+    "self": [
+     "K2Node_VariableGet_57.Viewer"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_59": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_60": [
+   "Get bHomeHuntVictimAnimation",
+   {
+    "self": [
+     "K2Node_VariableGet_59.Viewer"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_61": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_62": [
+   "Get Escaped",
+   {
+    "self": [
+     "K2Node_VariableGet_61.Viewer"
+    ]
+   }
+  ],
+  "K2Node_CommutativeAssociativeBinaryOperator_0": [
+   "OR Boolean",
+   {
+    "A": [
+     "K2Node_VariableGet_60.bHomeHuntVictimAnimation"
+    ],
+    "B": [
+     "K2Node_VariableGet_62.Escaped"
+    ]
+   }
+  ],
+  "K2Node_CommutativeAssociativeBinaryOperator_1": [
+   "OR Boolean",
+   {
+    "A": [
+     "K2Node_VariableGet_58.bHomeStoryInputLocked"
+    ],
+    "B": [
+     "K2Node_CommutativeAssociativeBinaryOperator_0.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_IfThenElse_28": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_0.then"
+    ],
+    "Condition": [
+     "K2Node_CommutativeAssociativeBinaryOperator_1.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_63": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_64": [
+   "Get InHiding",
+   {
+    "self": [
+     "K2Node_VariableGet_63.Viewer"
+    ]
+   }
+  ],
+  "K2Node_IfThenElse_29": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_28.else"
+    ],
+    "Condition": [
+     "K2Node_VariableGet_64.InHiding"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_65": [
+   "Get ViewH",
+   {}
+  ],
+  "K2Node_PromotableOperator_79": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_VariableGet_65.ViewH"
+    ],
+    "B": "132"
+   }
+  ],
+  "K2Node_VariableGet_66": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_67": [
+   "Get Candidate",
+   {
+    "self": [
+     "K2Node_VariableGet_66.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_80": [
+   "Equal (Integer)",
+   {
+    "A": [
+     "K2Node_VariableGet_67.Candidate"
+    ],
+    "B": "1"
+   }
+  ],
+  "K2Node_IfThenElse_30": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_29.else"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_80.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_55": [
+   "Project",
+   {
+    "Location": "-1507.4646935,-454.9424572,110.0000000",
+    "bClampToZeroPlane": "true"
+   }
+  ],
+  "K2Node_CallFunction_56": [
+   "BreakVector",
+   {
+    "InVec": [
+     "K2Node_CallFunction_55.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_68": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_69": [
+   "Get Closest",
+   {
+    "self": [
+     "K2Node_VariableGet_68.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_81": [
+   "float < float",
+   {
+    "A": [
+     "K2Node_VariableGet_69.Closest"
+    ],
+    "B": "165"
+   }
+  ],
+  "K2Node_IfThenElse_31": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_30.then"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_81.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_84": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_56.X"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_PromotableOperator_85": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_56.Y"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_CallFunction_58": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_IfThenElse_31.else"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Ring.T_Ring",
+    "ScreenX": [
+     "K2Node_PromotableOperator_84.ReturnValue"
+    ],
+    "ScreenY": [
+     "K2Node_PromotableOperator_85.ReturnValue"
+    ],
+    "Scale": "0.75",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_VariableGet_70": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_71": [
+   "Get Candidate",
+   {
+    "self": [
+     "K2Node_VariableGet_70.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_86": [
+   "Equal (Integer)",
+   {
+    "A": [
+     "K2Node_VariableGet_71.Candidate"
+    ],
+    "B": "2"
+   }
+  ],
+  "K2Node_IfThenElse_32": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_30.else"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_86.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_59": [
+   "Project",
+   {
+    "Location": "487.7748510,-227.4531485,110.0000000",
+    "bClampToZeroPlane": "true"
+   }
+  ],
+  "K2Node_CallFunction_60": [
+   "BreakVector",
+   {
+    "InVec": [
+     "K2Node_CallFunction_59.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_72": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_73": [
+   "Get Closest",
+   {
+    "self": [
+     "K2Node_VariableGet_72.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_87": [
+   "float < float",
+   {
+    "A": [
+     "K2Node_VariableGet_73.Closest"
+    ],
+    "B": "165"
+   }
+  ],
+  "K2Node_IfThenElse_33": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_32.then"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_87.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_90": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_60.X"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_PromotableOperator_91": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_60.Y"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_CallFunction_62": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_IfThenElse_33.else"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Ring.T_Ring",
+    "ScreenX": [
+     "K2Node_PromotableOperator_90.ReturnValue"
+    ],
+    "ScreenY": [
+     "K2Node_PromotableOperator_91.ReturnValue"
+    ],
+    "Scale": "0.75",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_VariableGet_74": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_75": [
+   "Get Candidate",
+   {
+    "self": [
+     "K2Node_VariableGet_74.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_92": [
+   "Equal (Integer)",
+   {
+    "A": [
+     "K2Node_VariableGet_75.Candidate"
+    ],
+    "B": "3"
+   }
+  ],
+  "K2Node_IfThenElse_34": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_32.else"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_92.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_63": [
+   "Project",
+   {
+    "Location": "-262.4459405,-562.8171357,110.0000000",
+    "bClampToZeroPlane": "true"
+   }
+  ],
+  "K2Node_CallFunction_64": [
+   "BreakVector",
+   {
+    "InVec": [
+     "K2Node_CallFunction_63.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_76": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_77": [
+   "Get Closest",
+   {
+    "self": [
+     "K2Node_VariableGet_76.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_93": [
+   "float < float",
+   {
+    "A": [
+     "K2Node_VariableGet_77.Closest"
+    ],
+    "B": "165"
+   }
+  ],
+  "K2Node_IfThenElse_35": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_34.then"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_93.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_96": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_64.X"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_PromotableOperator_97": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_64.Y"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_CallFunction_66": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_IfThenElse_35.else"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Ring.T_Ring",
+    "ScreenX": [
+     "K2Node_PromotableOperator_96.ReturnValue"
+    ],
+    "ScreenY": [
+     "K2Node_PromotableOperator_97.ReturnValue"
+    ],
+    "Scale": "0.75",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_VariableGet_78": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_79": [
+   "Get Candidate",
+   {
+    "self": [
+     "K2Node_VariableGet_78.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_98": [
+   "Equal (Integer)",
+   {
+    "A": [
+     "K2Node_VariableGet_79.Candidate"
+    ],
+    "B": "4"
+   }
+  ],
+  "K2Node_IfThenElse_36": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_34.else"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_98.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_67": [
+   "Project",
+   {
+    "Location": "-546.8298664,254.9909544,110.0000000",
+    "bClampToZeroPlane": "true"
+   }
+  ],
+  "K2Node_CallFunction_68": [
+   "BreakVector",
+   {
+    "InVec": [
+     "K2Node_CallFunction_67.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_80": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_81": [
+   "Get Closest",
+   {
+    "self": [
+     "K2Node_VariableGet_80.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_99": [
+   "float < float",
+   {
+    "A": [
+     "K2Node_VariableGet_81.Closest"
+    ],
+    "B": "165"
+   }
+  ],
+  "K2Node_IfThenElse_37": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_36.then"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_99.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_102": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_68.X"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_PromotableOperator_103": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_68.Y"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_CallFunction_70": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_IfThenElse_37.else"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Ring.T_Ring",
+    "ScreenX": [
+     "K2Node_PromotableOperator_102.ReturnValue"
+    ],
+    "ScreenY": [
+     "K2Node_PromotableOperator_103.ReturnValue"
+    ],
+    "Scale": "0.75",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_VariableGet_82": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_83": [
+   "Get Candidate",
+   {
+    "self": [
+     "K2Node_VariableGet_82.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_104": [
+   "Equal (Integer)",
+   {
+    "A": [
+     "K2Node_VariableGet_83.Candidate"
+    ],
+    "B": "5"
+   }
+  ],
+  "K2Node_IfThenElse_38": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_36.else"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_104.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_71": [
+   "Project",
+   {
+    "Location": "1264.7435837,-252.1259755,110.0000000",
+    "bClampToZeroPlane": "true"
+   }
+  ],
+  "K2Node_CallFunction_72": [
+   "BreakVector",
+   {
+    "InVec": [
+     "K2Node_CallFunction_71.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_84": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_85": [
+   "Get Closest",
+   {
+    "self": [
+     "K2Node_VariableGet_84.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_105": [
+   "float < float",
+   {
+    "A": [
+     "K2Node_VariableGet_85.Closest"
+    ],
+    "B": "165"
+   }
+  ],
+  "K2Node_IfThenElse_39": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_38.then"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_105.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_108": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_72.X"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_PromotableOperator_109": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_72.Y"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_CallFunction_74": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_IfThenElse_39.else"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Ring.T_Ring",
+    "ScreenX": [
+     "K2Node_PromotableOperator_108.ReturnValue"
+    ],
+    "ScreenY": [
+     "K2Node_PromotableOperator_109.ReturnValue"
+    ],
+    "Scale": "0.75",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_VariableGet_86": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_87": [
+   "Get Candidate",
+   {
+    "self": [
+     "K2Node_VariableGet_86.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_110": [
+   "Equal (Integer)",
+   {
+    "A": [
+     "K2Node_VariableGet_87.Candidate"
+    ],
+    "B": "6"
+   }
+  ],
+  "K2Node_IfThenElse_40": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_38.else"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_110.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_75": [
+   "Project",
+   {
+    "Location": "3220.1482210,95.2287485,110.0000000",
+    "bClampToZeroPlane": "true"
+   }
+  ],
+  "K2Node_CallFunction_76": [
+   "BreakVector",
+   {
+    "InVec": [
+     "K2Node_CallFunction_75.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_88": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_89": [
+   "Get Closest",
+   {
+    "self": [
+     "K2Node_VariableGet_88.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_111": [
+   "float < float",
+   {
+    "A": [
+     "K2Node_VariableGet_89.Closest"
+    ],
+    "B": "165"
+   }
+  ],
+  "K2Node_IfThenElse_41": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_40.then"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_111.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_114": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_76.X"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_PromotableOperator_115": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_76.Y"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_CallFunction_78": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_IfThenElse_41.else"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Ring.T_Ring",
+    "ScreenX": [
+     "K2Node_PromotableOperator_114.ReturnValue"
+    ],
+    "ScreenY": [
+     "K2Node_PromotableOperator_115.ReturnValue"
+    ],
+    "Scale": "0.75",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_VariableGet_90": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_91": [
+   "Get Candidate",
+   {
+    "self": [
+     "K2Node_VariableGet_90.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_116": [
+   "Equal (Integer)",
+   {
+    "A": [
+     "K2Node_VariableGet_91.Candidate"
+    ],
+    "B": "7"
+   }
+  ],
+  "K2Node_IfThenElse_42": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_40.else"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_116.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_79": [
+   "Project",
+   {
+    "Location": "432.1181646,-538.4716258,87.0000000",
+    "bClampToZeroPlane": "true"
+   }
+  ],
+  "K2Node_CallFunction_80": [
+   "BreakVector",
+   {
+    "InVec": [
+     "K2Node_CallFunction_79.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_92": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_93": [
+   "Get Closest",
+   {
+    "self": [
+     "K2Node_VariableGet_92.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_117": [
+   "float < float",
+   {
+    "A": [
+     "K2Node_VariableGet_93.Closest"
+    ],
+    "B": "165"
+   }
+  ],
+  "K2Node_IfThenElse_43": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_42.then"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_117.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_120": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_80.X"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_PromotableOperator_121": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_80.Y"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_CallFunction_82": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_IfThenElse_43.else"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Ring.T_Ring",
+    "ScreenX": [
+     "K2Node_PromotableOperator_120.ReturnValue"
+    ],
+    "ScreenY": [
+     "K2Node_PromotableOperator_121.ReturnValue"
+    ],
+    "Scale": "0.75",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_VariableGet_94": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_95": [
+   "Get Candidate",
+   {
+    "self": [
+     "K2Node_VariableGet_94.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_122": [
+   "Equal (Integer)",
+   {
+    "A": [
+     "K2Node_VariableGet_95.Candidate"
+    ],
+    "B": "8"
+   }
+  ],
+  "K2Node_IfThenElse_44": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_42.else"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_122.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_83": [
+   "Project",
+   {
+    "Location": "-402.1932776,590.7200970,98.0000000",
+    "bClampToZeroPlane": "true"
+   }
+  ],
+  "K2Node_CallFunction_84": [
+   "BreakVector",
+   {
+    "InVec": [
+     "K2Node_CallFunction_83.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_96": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_97": [
+   "Get Closest",
+   {
+    "self": [
+     "K2Node_VariableGet_96.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_123": [
+   "float < float",
+   {
+    "A": [
+     "K2Node_VariableGet_97.Closest"
+    ],
+    "B": "165"
+   }
+  ],
+  "K2Node_IfThenElse_45": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_44.then"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_123.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_126": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_84.X"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_PromotableOperator_127": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_84.Y"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_CallFunction_86": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_IfThenElse_45.else"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Ring.T_Ring",
+    "ScreenX": [
+     "K2Node_PromotableOperator_126.ReturnValue"
+    ],
+    "ScreenY": [
+     "K2Node_PromotableOperator_127.ReturnValue"
+    ],
+    "Scale": "0.75",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_VariableGet_98": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_99": [
+   "Get Candidate",
+   {
+    "self": [
+     "K2Node_VariableGet_98.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_128": [
+   "Equal (Integer)",
+   {
+    "A": [
+     "K2Node_VariableGet_99.Candidate"
+    ],
+    "B": "9"
+   }
+  ],
+  "K2Node_IfThenElse_46": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_44.else"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_128.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_87": [
+   "Project",
+   {
+    "Location": "1274.2577152,57.9002191,116.0000000",
+    "bClampToZeroPlane": "true"
+   }
+  ],
+  "K2Node_CallFunction_88": [
+   "BreakVector",
+   {
+    "InVec": [
+     "K2Node_CallFunction_87.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_100": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_101": [
+   "Get Closest",
+   {
+    "self": [
+     "K2Node_VariableGet_100.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_129": [
+   "float < float",
+   {
+    "A": [
+     "K2Node_VariableGet_101.Closest"
+    ],
+    "B": "165"
+   }
+  ],
+  "K2Node_IfThenElse_47": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_46.then"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_129.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_132": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_88.X"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_PromotableOperator_133": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_88.Y"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_CallFunction_90": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_IfThenElse_47.else"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Ring.T_Ring",
+    "ScreenX": [
+     "K2Node_PromotableOperator_132.ReturnValue"
+    ],
+    "ScreenY": [
+     "K2Node_PromotableOperator_133.ReturnValue"
+    ],
+    "Scale": "0.75",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_VariableGet_102": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_103": [
+   "Get Candidate",
+   {
+    "self": [
+     "K2Node_VariableGet_102.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_134": [
+   "Equal (Integer)",
+   {
+    "A": [
+     "K2Node_VariableGet_103.Candidate"
+    ],
+    "B": "10"
+   }
+  ],
+  "K2Node_IfThenElse_48": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_46.else"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_134.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_91": [
+   "Project",
+   {
+    "Location": "-1085.0612908,-745.9201974,90.0000000",
+    "bClampToZeroPlane": "true"
+   }
+  ],
+  "K2Node_CallFunction_92": [
+   "BreakVector",
+   {
+    "InVec": [
+     "K2Node_CallFunction_91.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_104": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_105": [
+   "Get Closest",
+   {
+    "self": [
+     "K2Node_VariableGet_104.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_135": [
+   "float < float",
+   {
+    "A": [
+     "K2Node_VariableGet_105.Closest"
+    ],
+    "B": "165"
+   }
+  ],
+  "K2Node_IfThenElse_49": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_48.then"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_135.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_138": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_92.X"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_PromotableOperator_139": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_92.Y"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_CallFunction_94": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_IfThenElse_49.else"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Ring.T_Ring",
+    "ScreenX": [
+     "K2Node_PromotableOperator_138.ReturnValue"
+    ],
+    "ScreenY": [
+     "K2Node_PromotableOperator_139.ReturnValue"
+    ],
+    "Scale": "0.75",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_VariableGet_106": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_107": [
+   "Get Candidate",
+   {
+    "self": [
+     "K2Node_VariableGet_106.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_140": [
+   "Equal (Integer)",
+   {
+    "A": [
+     "K2Node_VariableGet_107.Candidate"
+    ],
+    "B": "11"
+   }
+  ],
+  "K2Node_IfThenElse_50": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_48.else"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_140.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_95": [
+   "Project",
+   {
+    "Location": "501.7005249,-864.8582909,90.0000000",
+    "bClampToZeroPlane": "true"
+   }
+  ],
+  "K2Node_CallFunction_96": [
+   "BreakVector",
+   {
+    "InVec": [
+     "K2Node_CallFunction_95.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_108": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_109": [
+   "Get Closest",
+   {
+    "self": [
+     "K2Node_VariableGet_108.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_141": [
+   "float < float",
+   {
+    "A": [
+     "K2Node_VariableGet_109.Closest"
+    ],
+    "B": "165"
+   }
+  ],
+  "K2Node_IfThenElse_51": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_50.then"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_141.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_144": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_96.X"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_PromotableOperator_145": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_96.Y"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_CallFunction_98": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_IfThenElse_51.else"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Ring.T_Ring",
+    "ScreenX": [
+     "K2Node_PromotableOperator_144.ReturnValue"
+    ],
+    "ScreenY": [
+     "K2Node_PromotableOperator_145.ReturnValue"
+    ],
+    "Scale": "0.75",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_VariableGet_110": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_111": [
+   "Get Candidate",
+   {
+    "self": [
+     "K2Node_VariableGet_110.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_146": [
+   "Equal (Integer)",
+   {
+    "A": [
+     "K2Node_VariableGet_111.Candidate"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_IfThenElse_52": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_50.else"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_146.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_99": [
+   "Project",
+   {
+    "Location": "338.5167188,973.5507797,90.0000000",
+    "bClampToZeroPlane": "true"
+   }
+  ],
+  "K2Node_CallFunction_100": [
+   "BreakVector",
+   {
+    "InVec": [
+     "K2Node_CallFunction_99.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_112": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_113": [
+   "Get Closest",
+   {
+    "self": [
+     "K2Node_VariableGet_112.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_147": [
+   "float < float",
+   {
+    "A": [
+     "K2Node_VariableGet_113.Closest"
+    ],
+    "B": "165"
+   }
+  ],
+  "K2Node_IfThenElse_53": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_52.then"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_147.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_150": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_100.X"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_PromotableOperator_151": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_100.Y"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_CallFunction_102": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_IfThenElse_53.else"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Ring.T_Ring",
+    "ScreenX": [
+     "K2Node_PromotableOperator_150.ReturnValue"
+    ],
+    "ScreenY": [
+     "K2Node_PromotableOperator_151.ReturnValue"
+    ],
+    "Scale": "0.75",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_VariableGet_114": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_115": [
+   "Get Candidate",
+   {
+    "self": [
+     "K2Node_VariableGet_114.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_152": [
+   "Equal (Integer)",
+   {
+    "A": [
+     "K2Node_VariableGet_115.Candidate"
+    ],
+    "B": "13"
+   }
+  ],
+  "K2Node_IfThenElse_54": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_52.else"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_152.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_103": [
+   "Project",
+   {
+    "Location": "-249.2798565,515.4432372,90.0000000",
+    "bClampToZeroPlane": "true"
+   }
+  ],
+  "K2Node_CallFunction_104": [
+   "BreakVector",
+   {
+    "InVec": [
+     "K2Node_CallFunction_103.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_116": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_117": [
+   "Get Closest",
+   {
+    "self": [
+     "K2Node_VariableGet_116.Viewer"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_153": [
+   "float < float",
+   {
+    "A": [
+     "K2Node_VariableGet_117.Closest"
+    ],
+    "B": "165"
+   }
+  ],
+  "K2Node_IfThenElse_55": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_IfThenElse_54.then"
+    ],
+    "Condition": [
+     "K2Node_PromotableOperator_153.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_PromotableOperator_156": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_104.X"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_PromotableOperator_157": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_CallFunction_104.Y"
+    ],
+    "B": "12"
+   }
+  ],
+  "K2Node_CallFunction_106": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_IfThenElse_55.else"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Ring.T_Ring",
+    "ScreenX": [
+     "K2Node_PromotableOperator_156.ReturnValue"
+    ],
+    "ScreenY": [
+     "K2Node_PromotableOperator_157.ReturnValue"
+    ],
+    "Scale": "0.75",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_CallFunction_0": [
+   "GetPlayerController",
+   {
+    "PlayerIndex": "0"
+   }
+  ],
+  "K2Node_CallFunction_1": [
+   "ShouldDrawLegacyPrompts",
+   {
+    "Player": [
+     "K2Node_CallFunction_0.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_IfThenElse_0": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_CallFunction_3.then"
+    ],
+    "Condition": [
+     "K2Node_CallFunction_1.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_3": [
+   "DrawAdventureInteractionMouse",
+   {
+    "execute": [
+     "K2Node_FunctionEntry_0.then"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_4": [
+   "MakeVector2D",
+   {
+    "X": [
+     "K2Node_CallFunction_56.X"
+    ],
+    "Y": [
+     "K2Node_CallFunction_56.Y"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_5": [
+   "DrawInteractionMouse",
+   {
+    "execute": [
+     "K2Node_IfThenElse_31.then"
+    ],
+    "Center": [
+     "K2Node_CallFunction_4.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_6": [
+   "MakeVector2D",
+   {
+    "X": [
+     "K2Node_CallFunction_60.X"
+    ],
+    "Y": [
+     "K2Node_CallFunction_60.Y"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_7": [
+   "DrawInteractionMouse",
+   {
+    "execute": [
+     "K2Node_IfThenElse_33.then"
+    ],
+    "Center": [
+     "K2Node_CallFunction_6.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_8": [
+   "MakeVector2D",
+   {
+    "X": [
+     "K2Node_CallFunction_64.X"
+    ],
+    "Y": [
+     "K2Node_CallFunction_64.Y"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_9": [
+   "DrawInteractionMouse",
+   {
+    "execute": [
+     "K2Node_IfThenElse_35.then"
+    ],
+    "Center": [
+     "K2Node_CallFunction_8.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_10": [
+   "MakeVector2D",
+   {
+    "X": [
+     "K2Node_CallFunction_68.X"
+    ],
+    "Y": [
+     "K2Node_CallFunction_68.Y"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_11": [
+   "DrawInteractionMouse",
+   {
+    "execute": [
+     "K2Node_IfThenElse_37.then"
+    ],
+    "Center": [
+     "K2Node_CallFunction_10.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_12": [
+   "MakeVector2D",
+   {
+    "X": [
+     "K2Node_CallFunction_72.X"
+    ],
+    "Y": [
+     "K2Node_CallFunction_72.Y"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_13": [
+   "DrawInteractionMouse",
+   {
+    "execute": [
+     "K2Node_IfThenElse_39.then"
+    ],
+    "Center": [
+     "K2Node_CallFunction_12.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_14": [
+   "MakeVector2D",
+   {
+    "X": [
+     "K2Node_CallFunction_76.X"
+    ],
+    "Y": [
+     "K2Node_CallFunction_76.Y"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_15": [
+   "DrawInteractionMouse",
+   {
+    "execute": [
+     "K2Node_IfThenElse_41.then"
+    ],
+    "Center": [
+     "K2Node_CallFunction_14.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_16": [
+   "MakeVector2D",
+   {
+    "X": [
+     "K2Node_CallFunction_80.X"
+    ],
+    "Y": [
+     "K2Node_CallFunction_80.Y"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_17": [
+   "DrawInteractionMouse",
+   {
+    "execute": [
+     "K2Node_IfThenElse_43.then"
+    ],
+    "Center": [
+     "K2Node_CallFunction_16.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_18": [
+   "MakeVector2D",
+   {
+    "X": [
+     "K2Node_CallFunction_84.X"
+    ],
+    "Y": [
+     "K2Node_CallFunction_84.Y"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_19": [
+   "DrawInteractionMouse",
+   {
+    "execute": [
+     "K2Node_IfThenElse_45.then"
+    ],
+    "Center": [
+     "K2Node_CallFunction_18.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_20": [
+   "MakeVector2D",
+   {
+    "X": [
+     "K2Node_CallFunction_88.X"
+    ],
+    "Y": [
+     "K2Node_CallFunction_88.Y"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_21": [
+   "DrawInteractionMouse",
+   {
+    "execute": [
+     "K2Node_IfThenElse_47.then"
+    ],
+    "Center": [
+     "K2Node_CallFunction_20.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_22": [
+   "MakeVector2D",
+   {
+    "X": [
+     "K2Node_CallFunction_92.X"
+    ],
+    "Y": [
+     "K2Node_CallFunction_92.Y"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_23": [
+   "DrawInteractionMouse",
+   {
+    "execute": [
+     "K2Node_IfThenElse_49.then"
+    ],
+    "Center": [
+     "K2Node_CallFunction_22.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_24": [
+   "MakeVector2D",
+   {
+    "X": [
+     "K2Node_CallFunction_96.X"
+    ],
+    "Y": [
+     "K2Node_CallFunction_96.Y"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_25": [
+   "DrawInteractionMouse",
+   {
+    "execute": [
+     "K2Node_IfThenElse_51.then"
+    ],
+    "Center": [
+     "K2Node_CallFunction_24.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_26": [
+   "MakeVector2D",
+   {
+    "X": [
+     "K2Node_CallFunction_100.X"
+    ],
+    "Y": [
+     "K2Node_CallFunction_100.Y"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_27": [
+   "DrawInteractionMouse",
+   {
+    "execute": [
+     "K2Node_IfThenElse_53.then"
+    ],
+    "Center": [
+     "K2Node_CallFunction_26.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_28": [
+   "MakeVector2D",
+   {
+    "X": [
+     "K2Node_CallFunction_104.X"
+    ],
+    "Y": [
+     "K2Node_CallFunction_104.Y"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_29": [
+   "DrawInteractionMouse",
+   {
+    "execute": [
+     "K2Node_IfThenElse_55.then"
+    ],
+    "Center": [
+     "K2Node_CallFunction_28.ReturnValue"
+    ]
+   }
+  ]
+ },
+ "Notice": {
+  "K2Node_FunctionEntry_0": [
+   "Notice",
+   {}
+  ]
+ },
+ "Ending": {
+  "K2Node_FunctionEntry_0": [
+   "Ending",
+   {}
+  ]
+ },
+ "DrawKey": {
+  "K2Node_FunctionEntry_0": [
+   "DrawKey",
+   {}
+  ],
+  "K2Node_VariableGet_0": [
+   "Get ViewH",
+   {}
+  ],
+  "K2Node_PromotableOperator_0": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_VariableGet_0.ViewH"
+    ],
+    "B": "74"
+   }
+  ],
+  "K2Node_VariableGet_1": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_2": [
+   "Get CarryKey",
+   {
+    "self": [
+     "K2Node_VariableGet_1.Viewer"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_0": [
+   "DrawRect",
+   {
+    "execute": [
+     "K2Node_IfThenElse_0.then"
+    ],
+    "RectColor": "(R=.026,G=.020,B=.024,A=.92)",
+    "ScreenX": "24",
+    "ScreenY": [
+     "K2Node_PromotableOperator_0.ReturnValue"
+    ],
+    "ScreenW": "136",
+    "ScreenH": "48"
+   }
+  ],
+  "K2Node_PromotableOperator_1": [
+   "float + float",
+   {
+    "A": [
+     "K2Node_PromotableOperator_0.ReturnValue"
+    ],
+    "B": "7"
+   }
+  ],
+  "K2Node_CallFunction_1": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_CallFunction_0.then"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Key.T_Key",
+    "ScreenX": "30",
+    "ScreenY": [
+     "K2Node_PromotableOperator_1.ReturnValue"
+    ],
+    "Scale": "1.1",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_PromotableOperator_2": [
+   "float + float",
+   {
+    "A": [
+     "K2Node_PromotableOperator_0.ReturnValue"
+    ],
+    "B": "15"
+   }
+  ],
+  "K2Node_CallFunction_2": [
+   "DrawText",
+   {
+    "execute": [
+     "K2Node_CallFunction_1.then"
+    ],
+    "Text": "杂物间钥匙",
+    "TextColor": "(R=0.98,G=0.93,B=0.80,A=1)",
+    "ScreenX": "72",
+    "ScreenY": [
+     "K2Node_PromotableOperator_2.ReturnValue"
+    ],
+    "Scale": "1.000000",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_IfThenElse_0": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_FunctionEntry_0.then"
+    ],
+    "Condition": [
+     "K2Node_VariableGet_2.CarryKey"
+    ]
+   }
+  ]
+ },
+ "DrawFuse": {
+  "K2Node_FunctionEntry_0": [
+   "DrawFuse",
+   {}
+  ],
+  "K2Node_VariableGet_0": [
+   "Get ViewH",
+   {}
+  ],
+  "K2Node_PromotableOperator_0": [
+   "float - float",
+   {
+    "A": [
+     "K2Node_VariableGet_0.ViewH"
+    ],
+    "B": "74"
+   }
+  ],
+  "K2Node_VariableGet_1": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_VariableGet_2": [
+   "Get CarryFuse",
+   {
+    "self": [
+     "K2Node_VariableGet_1.Viewer"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_0": [
+   "DrawRect",
+   {
+    "execute": [
+     "K2Node_IfThenElse_0.then"
+    ],
+    "RectColor": "(R=.026,G=.020,B=.024,A=.92)",
+    "ScreenX": "170",
+    "ScreenY": [
+     "K2Node_PromotableOperator_0.ReturnValue"
+    ],
+    "ScreenW": "136",
+    "ScreenH": "48"
+   }
+  ],
+  "K2Node_PromotableOperator_1": [
+   "float + float",
+   {
+    "A": [
+     "K2Node_PromotableOperator_0.ReturnValue"
+    ],
+    "B": "7"
+   }
+  ],
+  "K2Node_CallFunction_1": [
+   "DrawTextureSimple",
+   {
+    "execute": [
+     "K2Node_CallFunction_0.then"
+    ],
+    "Texture": "/Game/HearthHouse/UI/T_Fuse.T_Fuse",
+    "ScreenX": "176",
+    "ScreenY": [
+     "K2Node_PromotableOperator_1.ReturnValue"
+    ],
+    "Scale": "1.1",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_PromotableOperator_2": [
+   "float + float",
+   {
+    "A": [
+     "K2Node_PromotableOperator_0.ReturnValue"
+    ],
+    "B": "15"
+   }
+  ],
+  "K2Node_CallFunction_2": [
+   "DrawText",
+   {
+    "execute": [
+     "K2Node_CallFunction_1.then"
+    ],
+    "Text": "保险丝",
+    "TextColor": "(R=0.98,G=0.93,B=0.80,A=1)",
+    "ScreenX": "218",
+    "ScreenY": [
+     "K2Node_PromotableOperator_2.ReturnValue"
+    ],
+    "Scale": "1.000000",
+    "bScalePosition": "false"
+   }
+  ],
+  "K2Node_IfThenElse_0": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_FunctionEntry_0.then"
+    ],
+    "Condition": [
+     "K2Node_VariableGet_2.CarryFuse"
+    ]
+   }
+  ]
+ },
+ "EventGraph": {
+  "K2Node_Event_0": [
+   "Event BeginPlay",
+   {}
+  ],
+  "K2Node_Event_1": [
+   "Event ActorBeginOverlap",
+   {}
+  ],
+  "K2Node_Event_2": [
+   "Event Tick",
+   {}
+  ],
+  "K2Node_Event_3": [
+   "Event ReceiveDrawHUD",
+   {}
+  ],
+  "K2Node_VariableSet_0": [
+   "Set ViewW",
+   {
+    "execute": [
+     "K2Node_Event_3.then"
+    ],
+    "ViewW": [
+     "K2Node_CallFunction_2.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_2": [
+   "To Float (Integer)",
+   {
+    "InInt": [
+     "K2Node_Event_3.SizeX"
+    ]
+   }
+  ],
+  "K2Node_VariableSet_1": [
+   "Set ViewH",
+   {
+    "execute": [
+     "K2Node_VariableSet_0.then"
+    ],
+    "ViewH": [
+     "K2Node_CallFunction_3.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_3": [
+   "To Float (Integer)",
+   {
+    "InInt": [
+     "K2Node_Event_3.SizeY"
+    ]
+   }
+  ],
+  "K2Node_VariableGet_0": [
+   "Get Viewer",
+   {}
+  ],
+  "K2Node_CallFunction_0": [
+   "IsValid",
+   {
+    "Object": [
+     "K2Node_VariableGet_0.Viewer"
+    ]
+   }
+  ],
+  "K2Node_IfThenElse_0": [
+   "Branch",
+   {
+    "execute": [
+     "K2Node_VariableSet_1.then"
+    ],
+    "Condition": [
+     "K2Node_CallFunction_0.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_1": [
+   "GetActorOfClass",
+   {
+    "execute": [
+     "K2Node_IfThenElse_0.else"
+    ],
+    "ActorClass": "/Game/HearthHouse/Blueprints/BP_player.BP_player_C"
+   }
+  ],
+  "K2Node_VariableSet_2": [
+   "Set Viewer",
+   {
+    "execute": [
+     "K2Node_CallFunction_1.then"
+    ],
+    "Viewer": [
+     "K2Node_CallFunction_1.ReturnValue"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_4": [
+   "Bag",
+   {
+    "execute": [
+     "K2Node_IfThenElse_0.then"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_5": [
+   "Prompts",
+   {
+    "execute": [
+     "K2Node_CallFunction_4.then"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_6": [
+   "Notice",
+   {
+    "execute": [
+     "K2Node_CallFunction_5.then"
+    ]
+   }
+  ],
+  "K2Node_CallFunction_7": [
+   "Ending",
+   {
+    "execute": [
+     "K2Node_CallFunction_6.then"
+    ]
+   }
+  ]
+ }
+}

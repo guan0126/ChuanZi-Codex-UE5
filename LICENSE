@@ -1,0 +1,39 @@
+《串子杀人魔》游戏制作笔记 / ChuanZi
+Copyright (c) 2026 guan0126
+https://github.com/guan0126/ChuanZi
+
+本仓库按内容类型分别授权。以下范围也适用于随附的独立笔记包。
+
+一、原创代码 · MIT
+
+项目作者拥有权利的原创源代码，包括 HomeStory 插件源码、原创 HLSL
+着色器代码、资料校验脚本和笔记中的原创程序代码，按 MIT 许可提供。
+许可全文见 LICENSES/MIT.txt。
+https://opensource.org/license/mit
+
+二、原创笔记 · CC BY 4.0
+
+项目作者撰写的原创笔记正文、提示词、说明表格、白板文字及 README
+采用知识共享署名 4.0 国际许可协议。转载或改编时请注明作者和作品来源，
+保留许可链接并标明改动。许可全文见 LICENSES/CC-BY-4.0.txt。
+https://creativecommons.org/licenses/by/4.0/
+
+署名示例（按实际使用情况注明改动）
+《串子杀人魔》游戏制作笔记，guan0126
+来源 https://github.com/guan0126/ChuanZi
+许可 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+本示例将衣柜搜查机制改编为另一场景的交互流程。
+
+三、图片、资源及第三方内容
+
+插画、截图和其他图片保留原权利人的权利，不适用以上两项许可。
+引擎内容、第三方代码、模型、音乐、字体、商标及其他第三方素材，
+沿用各自的权利和许可条款。引用、列出资源路径或提供下载链接不改变其授权。
+原生关卡、蓝图等二进制资产及其他未列明授权的内容不随原创源代码或
+笔记一并授权。需要另行授权的使用，请先联系相应权利人。
+
+This is a mixed-license repository. Original source code is licensed under
+MIT. Original written notes, prompts and canvas text are licensed under
+CC BY 4.0. These grants exclude images, native binary assets and third-party
+materials. Third-party works remain subject to their respective terms.
+

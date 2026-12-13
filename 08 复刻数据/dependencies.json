@@ -1,0 +1,1184 @@
+{
+ "/Game/HearthHouse/Presentation/T_Prologue": [],
+ "/Game/HearthHouse/Presentation/T_Menu": [],
+ "/Game/HearthHouse/Presentation/T_Loading": [],
+ "/Game/HearthHouse/Presentation/T_GrabGhost": [],
+ "/Game/HearthHouse/Presentation/T_GoodEnding": [],
+ "/Game/HearthHouse/Presentation/F_YaHei_KeypadDisplay": [],
+ "/Game/HearthHouse/Audio/DA_HomeAudio": [
+  "/Game/HearthHouse/Audio/Adventure/S_FuseInstall",
+  "/Game/HearthHouse/Audio/Adventure/S_Glass",
+  "/Game/HearthHouse/Audio/Adventure/S_JumpScare",
+  "/Game/HearthHouse/Audio/Adventure/S_LightsOff",
+  "/Game/HearthHouse/Audio/Events/S_BulbBreak1",
+  "/Game/HearthHouse/Audio/Events/S_BulbBreak2",
+  "/Game/HearthHouse/Audio/Events/S_BulbBreak3",
+  "/Game/HearthHouse/Audio/Events/S_BulbBreak4",
+  "/Game/HearthHouse/Audio/Events/S_EarthRumble",
+  "/Game/HearthHouse/Audio/Events/S_ElectricBuzz",
+  "/Game/HearthHouse/Audio/Events/S_KeypadPress",
+  "/Game/HearthHouse/Audio/Events/S_MonsterBreak01",
+  "/Game/HearthHouse/Audio/Events/S_MonsterBreak03",
+  "/Game/HearthHouse/Audio/Events/S_MonsterBreak07",
+  "/Game/HearthHouse/Audio/Events/S_MonsterClaw01",
+  "/Game/HearthHouse/Audio/Events/S_MonsterClaw02",
+  "/Game/HearthHouse/Audio/Events/S_PaintingDrop",
+  "/Game/HearthHouse/Audio/Hunt/S_HeavyStep1",
+  "/Game/HearthHouse/Audio/Hunt/S_HeavyStep2",
+  "/Game/HearthHouse/Audio/Hunt/S_HeavyStep3",
+  "/Game/HearthHouse/Audio/Hunt/S_HeavyStep4",
+  "/Game/HearthHouse/Audio/Hunt/S_HomeMonsterCapture",
+  "/Game/HearthHouse/Audio/Hunt/S_HomeMonsterEmerge",
+  "/Game/HearthHouse/Audio/S_HomeDialogueType",
+  "/Game/HearthHouse/Audio/Score/BGM_BadEnding",
+  "/Game/HearthHouse/Audio/Score/BGM_Chase",
+  "/Game/HearthHouse/Audio/Score/BGM_Emergence",
+  "/Game/HearthHouse/Audio/Score/BGM_Explore",
+  "/Game/HearthHouse/Audio/Score/BGM_GoodEnding",
+  "/Game/HearthHouse/Audio/Score/BGM_Menu",
+  "/Game/HearthHouse/Audio/Score/BGM_Opening",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_0",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_1",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_2",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_3",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_4",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_5",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_6",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_7",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_8",
+  "/Game/HearthHouse/UI/S_Objective",
+  "/Game/HorrorPuzzleMiniPack/Audio/SFX_HP_AccessDenied",
+  "/Game/HorrorPuzzleMiniPack/Audio/SFX_HP_AccessGranted",
+  "/Game/HorrorPuzzleMiniPack/Audio/SFX_HP_DoorUnlock",
+  "/Game/HorrorPuzzleMiniPack/Audio/SFX_HP_KeyPress",
+  "/Game/MonsterRoarsAndGrowls/wav/02_Ferocious_Roar",
+  "/Game/MonsterRoarsAndGrowls/wav/05_Chilling_Roar",
+  "/Game/MonsterRoarsAndGrowls/wav/16_Feral_Growl",
+  "/Game/MonsterRoarsAndGrowls/wav/22_Searching_Growl",
+  "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-01_Wav",
+  "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-02_Wav",
+  "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-03_Wav",
+  "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-04_Wav",
+  "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-05_Wav",
+  "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-06_Wav",
+  "/Game/door_voice/door01",
+  "/Game/door_voice/door02",
+  "/Game/door_voice/door03",
+  "/Game/door_voice/door04"
+ ],
+ "/Game/HearthHouse/Audio/Events/S_MonsterClaw02": [],
+ "/Game/HearthHouse/Audio/Events/S_MonsterClaw01": [],
+ "/Game/HearthHouse/Audio/Events/S_MonsterBreak07": [],
+ "/Game/HearthHouse/Audio/Events/S_MonsterBreak03": [],
+ "/Game/HearthHouse/Audio/Events/S_MonsterBreak01": [],
+ "/Game/HearthHouse/Audio/Events/S_KeypadPress": [],
+ "/Game/HearthHouse/Audio/Score/BGM_Opening": [],
+ "/Game/HearthHouse/Audio/Score/BGM_Menu": [],
+ "/Game/HearthHouse/Audio/Score/BGM_GoodEnding": [],
+ "/Game/HearthHouse/Audio/Score/BGM_Explore": [],
+ "/Game/HearthHouse/Audio/Score/BGM_Emergence": [],
+ "/Game/HearthHouse/Audio/Score/BGM_Chase": [],
+ "/Game/HearthHouse/Audio/Score/BGM_BadEnding": [],
+ "/Game/HearthHouse/Audio/Events/S_PaintingDrop": [],
+ "/Game/HearthHouse/Audio/Events/S_ElectricBuzz": [],
+ "/Game/HearthHouse/Audio/Events/S_EarthRumble": [],
+ "/Game/HearthHouse/Audio/Events/S_BulbBreak4": [],
+ "/Game/HearthHouse/Audio/Events/S_BulbBreak3": [],
+ "/Game/HearthHouse/Audio/Events/S_BulbBreak2": [],
+ "/Game/HearthHouse/Audio/Events/S_BulbBreak1": [],
+ "/Game/HorrorPuzzleMiniPack/Audio/SFX_HP_AccessGranted": [
+  "/Game/HorrorPuzzleMiniPack/Audio/ATT_HP_Puzzle"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Audio/ATT_HP_Puzzle": [],
+ "/Game/HearthHouse/Audio/Adventure/S_LightsOff": [],
+ "/Game/HearthHouse/Audio/Adventure/S_JumpScare": [],
+ "/Game/HearthHouse/Audio/Adventure/S_FuseInstall": [],
+ "/Game/HearthHouse/Audio/Wood/S_WoodStep_8": [],
+ "/Game/HearthHouse/Audio/Wood/S_WoodStep_7": [],
+ "/Game/HearthHouse/Audio/Wood/S_WoodStep_6": [],
+ "/Game/HearthHouse/Audio/Wood/S_WoodStep_5": [],
+ "/Game/HearthHouse/Audio/Wood/S_WoodStep_4": [],
+ "/Game/HearthHouse/Audio/Wood/S_WoodStep_3": [],
+ "/Game/HearthHouse/Audio/Wood/S_WoodStep_2": [],
+ "/Game/HearthHouse/Audio/Wood/S_WoodStep_1": [],
+ "/Game/HearthHouse/Audio/Wood/S_WoodStep_0": [],
+ "/Game/HearthHouse/Audio/S_HomeDialogueType": [],
+ "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-06_Wav": [],
+ "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-05_Wav": [],
+ "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-04_Wav": [],
+ "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-03_Wav": [],
+ "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-02_Wav": [],
+ "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-01_Wav": [],
+ "/Game/HearthHouse/Audio/Hunt/S_HomeMonsterEmerge": [],
+ "/Game/HearthHouse/Audio/Hunt/S_HomeMonsterCapture": [],
+ "/Game/MonsterRoarsAndGrowls/wav/22_Searching_Growl": [],
+ "/Game/MonsterRoarsAndGrowls/wav/16_Feral_Growl": [],
+ "/Game/MonsterRoarsAndGrowls/wav/05_Chilling_Roar": [],
+ "/Game/MonsterRoarsAndGrowls/wav/02_Ferocious_Roar": [],
+ "/Game/HearthHouse/Audio/Hunt/S_HeavyStep4": [],
+ "/Game/HearthHouse/Audio/Hunt/S_HeavyStep3": [],
+ "/Game/HearthHouse/Audio/Hunt/S_HeavyStep2": [],
+ "/Game/HearthHouse/Audio/Hunt/S_HeavyStep1": [],
+ "/Game/door_voice/door04": [],
+ "/Game/door_voice/door03": [],
+ "/Game/door_voice/door02": [],
+ "/Game/door_voice/door01": [],
+ "/Game/HearthHouse/Audio/Adventure/S_Glass": [],
+ "/Game/HorrorPuzzleMiniPack/Audio/SFX_HP_KeyPress": [
+  "/Game/HorrorPuzzleMiniPack/Audio/ATT_HP_Puzzle"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Audio/SFX_HP_DoorUnlock": [
+  "/Game/HorrorPuzzleMiniPack/Audio/ATT_HP_Puzzle"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Audio/SFX_HP_AccessDenied": [
+  "/Game/HorrorPuzzleMiniPack/Audio/ATT_HP_Puzzle"
+ ],
+ "/Game/HearthHouse/UI/S_Objective": [],
+ "/Game/HearthHouse/Maps/L_HomeMenu": [],
+ "/Game/HearthHouse/Maps/L_HomeEscape": [
+  "/Game/Fab/PS1_Computer/Old_Computer_V31",
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/floor_carpet/StaticMeshes/floor_carpet",
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/radiator/StaticMeshes/radiator",
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered/StaticMeshes/wall_papered",
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered_torn/StaticMeshes/wall_papered_torn",
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/calendar_farm/StaticMeshes/calendar_farm",
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/cookstove/StaticMeshes/cookstove",
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/floor_lino/StaticMeshes/floor_lino",
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/hoosier/StaticMeshes/hoosier",
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/pump_sink/StaticMeshes/pump_sink",
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/sampler/StaticMeshes/sampler",
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/table_pine/StaticMeshes/table_pine",
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/wall_kitchen/StaticMeshes/wall_kitchen",
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/bed_motel/StaticMeshes/bed_motel",
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/floor_motel/StaticMeshes/floor_motel",
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/lamp_motel/StaticMeshes/lamp_motel",
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/nightstand_motel/StaticMeshes/nightstand_motel",
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/painting_motel/StaticMeshes/painting_motel",
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/tv_motel/StaticMeshes/tv_motel",
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/tv_motel/StaticMeshes/tv_motel_screen",
+  "/Game/HearthHouse/Art/Adventure/M_ComputerPicture",
+  "/Game/HearthHouse/Art/Adventure/M_ComputerShell",
+  "/Game/HearthHouse/Art/Adventure/SM_BrokenBottle",
+  "/Game/HearthHouse/Art/Adventure/SM_DataDisc",
+  "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_DoorFrame_Metal_Home",
+  "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_DoorFrame_Paint_Home",
+  "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_DoorLeaf_Metal_Home",
+  "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_DoorLeaf_Paint_Home",
+  "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_Keypad_Label_Home",
+  "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_Keypad_Metal_Home",
+  "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_Keypad_Paint_Home",
+  "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_LED_Home",
+  "/Game/HearthHouse/Art/Adventure/Sight/M_FoundObjects_Home",
+  "/Game/HearthHouse/Art/Adventure/Sight/M_HP_Glass_Home",
+  "/Game/HearthHouse/Art/Adventure/Sight/M_HP_KeyLabel_Home",
+  "/Game/HearthHouse/Art/Adventure/Sight/M_HP_LCDText_Home",
+  "/Game/HearthHouse/Art/Adventure/Sight/M_HP_LCD_Home",
+  "/Game/HearthHouse/Art/Adventure/Sight/M_TelevisionPhosphor_Home",
+  "/Game/HearthHouse/Art/M_HomePixelResolve",
+  "/Game/HearthHouse/Art/M_HomePixelSight",
+  "/Game/HearthHouse/Art/M_HomeWallCoverage",
+  "/Game/HearthHouse/Art/M_Iron",
+  "/Game/HearthHouse/Art/M_Walnut",
+  "/Game/HearthHouse/Art/Sight/MI_Cabinet_A_a29fe62d",
+  "/Game/HearthHouse/Art/Sight/MI_CenterTable_A_ee4c708a",
+  "/Game/HearthHouse/Art/Sight/MI_Dish_Ceramic_6e17580c",
+  "/Game/HearthHouse/Art/Sight/MI_Dish_Metal_f99e840e",
+  "/Game/HearthHouse/Art/Sight/MI_Jar_Ceramic_020b38a3",
+  "/Game/HearthHouse/Art/Sight/MI_Lampshade_27a606e9",
+  "/Game/HearthHouse/Art/Sight/MI_PhotoFrame_A_b3a3c85b",
+  "/Game/HearthHouse/Art/Sight/MI_Shelf_A_157b50ea",
+  "/Game/HearthHouse/Art/Sight/MI_SideTable_B_43cdee90",
+  "/Game/HearthHouse/Art/Sight/M_Brass_76b55792",
+  "/Game/HearthHouse/Art/Sight/M_Cream_e431f97f",
+  "/Game/HearthHouse/Art/Sight/M_Honey_ede9de46",
+  "/Game/HearthHouse/Art/Sight/M_Iron_91f67a9c",
+  "/Game/HearthHouse/Art/Sight/M_Panel_d119304a",
+  "/Game/HearthHouse/Art/Sight/M_Plum_d8c6c38b",
+  "/Game/HearthHouse/Art/Sight/M_Runner_591b5ebd",
+  "/Game/HearthHouse/Art/Sight/M_Walnut_1a338d98",
+  "/Game/HearthHouse/Art/Sight/M_Weave_72838057",
+  "/Game/HearthHouse/Art/Sight/props_044824b3",
+  "/Game/HearthHouse/Art/Sight/props_0bafe133",
+  "/Game/HearthHouse/Art/Sight/props_16d12838",
+  "/Game/HearthHouse/Art/Sight/props_552c788c",
+  "/Game/HearthHouse/Art/Sight/props_565bdb04",
+  "/Game/HearthHouse/Art/Sight/props_5e7af521",
+  "/Game/HearthHouse/Art/Sight/props_6ea56568",
+  "/Game/HearthHouse/Art/Sight/props_74950866",
+  "/Game/HearthHouse/Art/Sight/props_9997bc7a",
+  "/Game/HearthHouse/Art/Sight/props_a6272a91",
+  "/Game/HearthHouse/Art/Sight/props_a7e88daf",
+  "/Game/HearthHouse/Art/Sight/props_ae627318",
+  "/Game/HearthHouse/Art/Sight/props_bff447d7",
+  "/Game/HearthHouse/Art/Sight/props_de9fb53f",
+  "/Game/HearthHouse/Art/Sight/props_e2a7ecda",
+  "/Game/HearthHouse/Audio/Adventure/S_FuseInstall",
+  "/Game/HearthHouse/Audio/Adventure/S_JumpScare",
+  "/Game/HearthHouse/Audio/Adventure/S_LightsOff",
+  "/Game/HearthHouse/Blueprints/BP_FallingHallPainting",
+  "/Game/HearthHouse/Blueprints/BP_HomeHuntDirector",
+  "/Game/HearthHouse/Blueprints/BP_HomeLighter",
+  "/Game/HearthHouse/Blueprints/BP_HomeMode",
+  "/Game/HearthHouse/Blueprints/BP_HomeStoryDirector",
+  "/Game/HearthHouse/Blueprints/BP_LivingJumpScarePoint",
+  "/Game/HearthHouse/Blueprints/BP_LivingPursuitSpawnPoint",
+  "/Game/HearthHouse/Blueprints/BP_player",
+  "/Game/HorrorPuzzleMiniPack/Meshes/SM_HP_DoorFrame",
+  "/Game/HorrorPuzzleMiniPack/Meshes/SM_HP_DoorLeaf",
+  "/Game/HorrorPuzzleMiniPack/Meshes/SM_HP_Keypad_Body",
+  "/Game/HorrorPuzzleMiniPack/Meshes/SM_HP_Keypad_Key",
+  "/Game/HorrorPuzzleMiniPack/Meshes/SM_HP_Keypad_KeyWide",
+  "/Game/HorrorPuzzleMiniPack/Meshes/SM_HP_Keypad_LEDBar",
+  "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Cabinets/SM_Cabinet_A0",
+  "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Cabinets/SM_Cabinet_A_Door_0",
+  "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Dish_Ceramic_A0",
+  "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Dish_Ceramic_A1",
+  "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Dish_Metal_A1",
+  "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Jar_A",
+  "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Lamp_A",
+  "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_PhotoFrame_A0",
+  "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_PhotoFrame_A1",
+  "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Shelf_A0",
+  "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Table_Center_A0",
+  "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Table_Side_B0"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Cabinets/SM_Cabinet_A_Door_0": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Cabinet_A"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Cabinet_A": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/M_OpaqueMaster",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_OcclusionRoughnessMetallic"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/M_OpaqueMaster": [
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_OcclusionRoughnessMetallic"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_OcclusionRoughnessMetallic": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_Normal": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_BaseColor": [],
+ "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Table_Center_A0": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_CenterTable_A"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_CenterTable_A": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/M_OpaqueMaster",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_CenterTable_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_CenterTable_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_CenterTable_OcclusionRoughnessMetallic"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_CenterTable_OcclusionRoughnessMetallic": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_CenterTable_Normal": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_CenterTable_BaseColor": [],
+ "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Cabinets/SM_Cabinet_A0": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Cabinet_A"
+ ],
+ "/Game/HearthHouse/Art/Adventure/Sight/M_TelevisionPhosphor_Home": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/MPC_HomeSight": [],
+ "/Game/HearthHouse/Art/Adventure/Sight/M_HP_LCD_Home": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Adventure/Sight/M_HP_LCDText_Home": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Adventure/Sight/M_HP_KeyLabel_Home": [
+  "/Game/HearthHouse/Art/MPC_HomeSight",
+  "/Game/HorrorPuzzleMiniPack/Textures/Decals/T_HP_KeypadLabels_M",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelDark_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelDark_ORM"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelDark_BC": [],
+ "/Game/HorrorPuzzleMiniPack/Textures/Decals/T_HP_KeypadLabels_M": [],
+ "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelDark_ORM": [],
+ "/Game/HearthHouse/Art/Adventure/Sight/M_HP_Glass_Home": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Adventure/Sight/M_FoundObjects_Home": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_LED_Home": [
+  "/Game/HearthHouse/Art/Adventure/Sight/M_HP_Emissive_Home"
+ ],
+ "/Game/HearthHouse/Art/Adventure/Sight/M_HP_Emissive_Home": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_Keypad_Paint_Home": [
+  "/Game/HearthHouse/Art/Adventure/Sight/M_HP_Surface_Home",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_Keypad_Body_Mask",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM"
+ ],
+ "/Game/HearthHouse/Art/Adventure/Sight/M_HP_Surface_Home": [
+  "/Game/HearthHouse/Art/MPC_HomeSight",
+  "/Game/HorrorPuzzleMiniPack/Textures/Decals/T_HP_White",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM": [],
+ "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N": [],
+ "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC": [],
+ "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_ORM": [],
+ "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_N": [],
+ "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_BC": [],
+ "/Game/HorrorPuzzleMiniPack/Textures/Decals/T_HP_White": [],
+ "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_Keypad_Body_Mask": [],
+ "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_Keypad_Metal_Home": [
+  "/Game/HearthHouse/Art/Adventure/Sight/M_HP_Surface_Home",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_Keypad_Body_Mask",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_ORM"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_ORM": [],
+ "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_N": [],
+ "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_BC": [],
+ "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_Keypad_Label_Home": [
+  "/Game/HearthHouse/Art/Adventure/Sight/M_HP_Label_Home",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_Keypad_Body_Mask"
+ ],
+ "/Game/HearthHouse/Art/Adventure/Sight/M_HP_Label_Home": [
+  "/Game/HearthHouse/Art/MPC_HomeSight",
+  "/Game/HorrorPuzzleMiniPack/Textures/Decals/T_HP_Labels_M",
+  "/Game/HorrorPuzzleMiniPack/Textures/Decals/T_HP_White",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Plaster_BC"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Plaster_BC": [],
+ "/Game/HorrorPuzzleMiniPack/Textures/Decals/T_HP_Labels_M": [],
+ "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_DoorLeaf_Paint_Home": [
+  "/Game/HearthHouse/Art/Adventure/Sight/M_HP_Surface_Home",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_DoorLeaf_Mask",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_DoorLeaf_Mask": [],
+ "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_DoorLeaf_Metal_Home": [
+  "/Game/HearthHouse/Art/Adventure/Sight/M_HP_Surface_Home",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_DoorLeaf_Mask",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_ORM"
+ ],
+ "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_DoorFrame_Paint_Home": [
+  "/Game/HearthHouse/Art/Adventure/Sight/M_HP_Surface_Home",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_DoorFrame_Mask",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_DoorFrame_Mask": [],
+ "/Game/HearthHouse/Art/Adventure/Sight/MI_HP_DoorFrame_Metal_Home": [
+  "/Game/HearthHouse/Art/Adventure/Sight/M_HP_Surface_Home",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_DoorFrame_Mask",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_ORM"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/tv_motel/StaticMeshes/tv_motel_screen": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/tv_motel/Materials/props"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/tv_motel/Materials/props": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/tv_motel/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/tv_motel/Textures/atlas": [],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/tv_motel/StaticMeshes/tv_motel": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/tv_motel/Materials/props"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/nightstand_motel/StaticMeshes/nightstand_motel": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/nightstand_motel/Materials/props"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/nightstand_motel/Materials/props": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/nightstand_motel/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/nightstand_motel/Textures/atlas": [],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/lamp_motel/StaticMeshes/lamp_motel": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/lamp_motel/Materials/props"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/lamp_motel/Materials/props": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/lamp_motel/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/lamp_motel/Textures/atlas": [],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/floor_motel/StaticMeshes/floor_motel": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/floor_motel/Materials/props"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/floor_motel/Materials/props": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/floor_motel/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/floor_motel/Textures/atlas": [],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/bed_motel/StaticMeshes/bed_motel": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/bed_motel/Materials/props"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/bed_motel/Materials/props": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/bed_motel/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/bed_motel/Textures/atlas": [],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/wall_kitchen/StaticMeshes/wall_kitchen": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/wall_kitchen/Materials/props"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/wall_kitchen/Materials/props": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/wall_kitchen/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/wall_kitchen/Textures/atlas": [],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/table_pine/StaticMeshes/table_pine": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/table_pine/Materials/props"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/table_pine/Materials/props": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/table_pine/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/table_pine/Textures/atlas": [],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/sampler/StaticMeshes/sampler": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/sampler/Materials/props"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/sampler/Materials/props": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/sampler/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/sampler/Textures/atlas": [],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/pump_sink/StaticMeshes/pump_sink": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/pump_sink/Materials/props"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/pump_sink/Materials/props": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/pump_sink/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/pump_sink/Textures/atlas": [],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/hoosier/StaticMeshes/hoosier": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/hoosier/Materials/props"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/hoosier/Materials/props": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/hoosier/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/hoosier/Textures/atlas": [],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/floor_lino/StaticMeshes/floor_lino": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/floor_lino/Materials/props"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/floor_lino/Materials/props": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/floor_lino/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/floor_lino/Textures/atlas": [],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/cookstove/StaticMeshes/cookstove": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/cookstove/Materials/props"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/cookstove/Materials/props": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/cookstove/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/cookstove/Textures/atlas": [],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/calendar_farm/StaticMeshes/calendar_farm": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/calendar_farm/Materials/props"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/calendar_farm/Materials/props": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/calendar_farm/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/calendar_farm/Textures/atlas": [],
+ "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered_torn/StaticMeshes/wall_papered_torn": [
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered_torn/Materials/props"
+ ],
+ "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered_torn/Materials/props": [
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered_torn/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered_torn/Textures/atlas": [],
+ "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered/StaticMeshes/wall_papered": [
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered/Materials/props"
+ ],
+ "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered/Materials/props": [
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered/Textures/atlas": [],
+ "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/radiator/StaticMeshes/radiator": [
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/radiator/Materials/props"
+ ],
+ "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/radiator/Materials/props": [
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/radiator/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/radiator/Textures/atlas": [],
+ "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/floor_carpet/StaticMeshes/floor_carpet": [
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/floor_carpet/Materials/props"
+ ],
+ "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/floor_carpet/Materials/props": [
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/floor_carpet/Textures/atlas"
+ ],
+ "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/floor_carpet/Textures/atlas": [],
+ "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Table_Side_B0": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_SideTable_B"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_SideTable_B": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/M_OpaqueMaster",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_SideTable_B_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_SideTable_B_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_SideTable_B_OcclusionRoughnessMetallic"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_SideTable_B_OcclusionRoughnessMetallic": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_SideTable_B_Normal": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_SideTable_B_BaseColor": [],
+ "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Shelf_A0": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Shelf_A"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Shelf_A": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/M_OpaqueMaster",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Shelf_A_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Shelf_A_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Shelf_A_OcclusionRoughnessMetallic"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Shelf_A_OcclusionRoughnessMetallic": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Shelf_A_Normal": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Shelf_A_BaseColor": [],
+ "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_PhotoFrame_A1": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_PhotoFrame_A"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_PhotoFrame_A": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/M_OpaqueMaster",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_PhotoFrame_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_PhotoFrame_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_PhotoFrame_OcclusionRoughnessMetallic"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_PhotoFrame_OcclusionRoughnessMetallic": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_PhotoFrame_Normal": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_PhotoFrame_BaseColor": [],
+ "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_PhotoFrame_A0": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_PhotoFrame_A"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Lamp_A": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Lampshade"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Lampshade": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/M_OpaqueMaster",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Lampshade_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Lampshade_Emissive",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Lampshade_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Lampshade_OcclusionRoughnessMetallic"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Lampshade_OcclusionRoughnessMetallic": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Lampshade_Normal": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Lampshade_Emissive": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Lampshade_BaseColor": [],
+ "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Jar_A": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Jar_Ceramic"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Jar_Ceramic": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/M_OpaqueMaster",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Jar_Ceramic_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Jar_Ceramic_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Jar_Ceramic_OcclusionRoughnessMetallic"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Jar_Ceramic_OcclusionRoughnessMetallic": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Jar_Ceramic_Normal": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Jar_Ceramic_BaseColor": [],
+ "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Dish_Metal_A1": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Dish_Metal"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Dish_Metal": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/M_OpaqueMaster",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Metal_Dish_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Metal_Dish_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Metal_Dish_OcclusionRoughnessMetallic"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Metal_Dish_OcclusionRoughnessMetallic": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Metal_Dish_Normal": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Metal_Dish_BaseColor": [],
+ "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Dish_Ceramic_A1": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Dish_Ceramic"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Dish_Ceramic": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/M_OpaqueMaster",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Dish_Ceramic_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Dish_Ceramic_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Dish_Ceramic_OcclusionRoughnessMetallic"
+ ],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Dish_Ceramic_OcclusionRoughnessMetallic": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Dish_Ceramic_Normal": [],
+ "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Dish_Ceramic_BaseColor": [],
+ "/Game/LucapyAssets/OldLivingRoom/StaticMeshes/Props/SM_Dish_Ceramic_A0": [
+  "/Game/LucapyAssets/OldLivingRoom/Materials/StandardMaterials/MI_Dish_Ceramic"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_e2a7ecda": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/hoosier/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_de9fb53f": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/wall_kitchen/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_bff447d7": [
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_ae627318": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/painting_motel/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/painting_motel/Textures/atlas": [],
+ "/Game/HearthHouse/Art/Sight/props_a7e88daf": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/nightstand_motel/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_a6272a91": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/pump_sink/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_9997bc7a": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/tv_motel/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_74950866": [
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/radiator/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_6ea56568": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/calendar_farm/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_5e7af521": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/lamp_motel/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_565bdb04": [
+  "/Game/Fab/PSX_Apartment_Kit_Free_-_Horror_Kit_Sampler/wall_papered_torn/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_552c788c": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/cookstove/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_16d12838": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/sampler/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_0bafe133": [
+  "/Game/Fab/PSX_Horror_Farm_Kit_Free_-_Farmhouse_Kitchen_Sampler/table_pine/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/props_044824b3": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/bed_motel/Textures/atlas",
+  "/Game/HearthHouse/Art/Sight/M_GLTF_84c626e7"
+ ],
+ "/Game/HearthHouse/Art/Sight/M_Weave_72838057": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Sight/M_Walnut_1a338d98": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Sight/M_Runner_591b5ebd": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Sight/M_Plum_d8c6c38b": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Sight/M_Panel_d119304a": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Sight/M_Iron_91f67a9c": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Sight/M_Honey_ede9de46": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Sight/M_Cream_e431f97f": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Sight/M_Brass_76b55792": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/Sight/MI_SideTable_B_43cdee90": [
+  "/Game/HearthHouse/Art/Sight/M_OpaqueMaster_37a283dd",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_SideTable_B_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_SideTable_B_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_SideTable_B_OcclusionRoughnessMetallic"
+ ],
+ "/Game/HearthHouse/Art/Sight/M_OpaqueMaster_37a283dd": [
+  "/Game/HearthHouse/Art/MPC_HomeSight",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_OcclusionRoughnessMetallic"
+ ],
+ "/Game/HearthHouse/Art/Sight/MI_Shelf_A_157b50ea": [
+  "/Game/HearthHouse/Art/Sight/M_OpaqueMaster_37a283dd",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Shelf_A_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Shelf_A_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Shelf_A_OcclusionRoughnessMetallic"
+ ],
+ "/Game/HearthHouse/Art/Sight/MI_PhotoFrame_A_b3a3c85b": [
+  "/Game/HearthHouse/Art/Sight/M_OpaqueMaster_37a283dd",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_PhotoFrame_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_PhotoFrame_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_PhotoFrame_OcclusionRoughnessMetallic"
+ ],
+ "/Game/HearthHouse/Art/Sight/MI_Lampshade_27a606e9": [
+  "/Game/HearthHouse/Art/Sight/M_OpaqueMaster_37a283dd",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Lampshade_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Lampshade_Emissive",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Lampshade_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Lampshade_OcclusionRoughnessMetallic"
+ ],
+ "/Game/HearthHouse/Art/Sight/MI_Jar_Ceramic_020b38a3": [
+  "/Game/HearthHouse/Art/Sight/M_OpaqueMaster_37a283dd",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Jar_Ceramic_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Jar_Ceramic_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Jar_Ceramic_OcclusionRoughnessMetallic"
+ ],
+ "/Game/HearthHouse/Art/Sight/MI_Dish_Metal_f99e840e": [
+  "/Game/HearthHouse/Art/Sight/M_OpaqueMaster_37a283dd",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Metal_Dish_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Metal_Dish_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Metal_Dish_OcclusionRoughnessMetallic"
+ ],
+ "/Game/HearthHouse/Art/Sight/MI_Dish_Ceramic_6e17580c": [
+  "/Game/HearthHouse/Art/Sight/M_OpaqueMaster_37a283dd",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Dish_Ceramic_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Dish_Ceramic_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_Dish_Ceramic_OcclusionRoughnessMetallic"
+ ],
+ "/Game/HearthHouse/Art/Sight/MI_CenterTable_A_ee4c708a": [
+  "/Game/HearthHouse/Art/Sight/M_OpaqueMaster_37a283dd",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_CenterTable_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_CenterTable_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Props/T_CenterTable_OcclusionRoughnessMetallic"
+ ],
+ "/Game/HearthHouse/Art/Sight/MI_Cabinet_A_a29fe62d": [
+  "/Game/HearthHouse/Art/Sight/M_OpaqueMaster_37a283dd",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_BaseColor",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_Normal",
+  "/Game/LucapyAssets/OldLivingRoom/Textures/Cabinet/T_Cabinet_A_OcclusionRoughnessMetallic"
+ ],
+ "/Game/HearthHouse/Art/Adventure/SM_DataDisc": [
+  "/Game/HearthHouse/Art/Adventure/M_FoundObjects"
+ ],
+ "/Game/HearthHouse/Art/Adventure/M_FoundObjects": [],
+ "/Game/HearthHouse/Art/Adventure/SM_BrokenBottle": [
+  "/Game/HearthHouse/Art/Adventure/M_FoundObjects"
+ ],
+ "/Game/HearthHouse/Art/Adventure/M_ComputerShell": [
+  "/Game/Fab/PS1_Computer/Additional_Textures/Old_Computer_V3"
+ ],
+ "/Game/Fab/PS1_Computer/Additional_Textures/Old_Computer_V3": [],
+ "/Game/HearthHouse/Art/Adventure/M_ComputerPicture": [
+  "/Game/Fab/PS1_Computer/Textures/Screen_Emit"
+ ],
+ "/Game/Fab/PS1_Computer/Textures/Screen_Emit": [],
+ "/Game/HorrorPuzzleMiniPack/Meshes/SM_HP_Keypad_LEDBar": [
+  "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_LED"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_LED": [
+  "/Game/HorrorPuzzleMiniPack/Materials/M_HP_Emissive"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Materials/M_HP_Emissive": [],
+ "/Game/HorrorPuzzleMiniPack/Meshes/SM_HP_Keypad_KeyWide": [
+  "/Game/HorrorPuzzleMiniPack/Materials/M_HP_KeyLabel"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Materials/M_HP_KeyLabel": [
+  "/Game/HorrorPuzzleMiniPack/Textures/Decals/T_HP_KeypadLabels_M",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelDark_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelDark_ORM"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Meshes/SM_HP_Keypad_Key": [
+  "/Game/HorrorPuzzleMiniPack/Materials/M_HP_KeyLabel"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Meshes/SM_HP_Keypad_Body": [
+  "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_Keypad_Label",
+  "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_Keypad_Metal",
+  "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_Keypad_Paint",
+  "/Game/HorrorPuzzleMiniPack/Materials/M_HP_Glass",
+  "/Game/HorrorPuzzleMiniPack/Materials/M_HP_LCD"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_Keypad_Paint": [
+  "/Game/HorrorPuzzleMiniPack/Materials/M_HP_Surface",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_Keypad_Body_Mask",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Materials/M_HP_Surface": [
+  "/Game/HorrorPuzzleMiniPack/Textures/Decals/T_HP_White",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_Keypad_Metal": [
+  "/Game/HorrorPuzzleMiniPack/Materials/M_HP_Surface",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_Keypad_Body_Mask",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_ORM"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_Keypad_Label": [
+  "/Game/HorrorPuzzleMiniPack/Materials/M_HP_Label",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_Keypad_Body_Mask"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Materials/M_HP_Label": [
+  "/Game/HorrorPuzzleMiniPack/Textures/Decals/T_HP_Labels_M",
+  "/Game/HorrorPuzzleMiniPack/Textures/Decals/T_HP_White",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Plaster_BC"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Materials/M_HP_LCD": [],
+ "/Game/HorrorPuzzleMiniPack/Materials/M_HP_Glass": [],
+ "/Game/HorrorPuzzleMiniPack/Meshes/SM_HP_DoorLeaf": [
+  "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_DoorLeaf_Metal",
+  "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_DoorLeaf_Paint"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_DoorLeaf_Paint": [
+  "/Game/HorrorPuzzleMiniPack/Materials/M_HP_Surface",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_DoorLeaf_Mask",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_DoorLeaf_Metal": [
+  "/Game/HorrorPuzzleMiniPack/Materials/M_HP_Surface",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_DoorLeaf_Mask",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_ORM"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Meshes/SM_HP_DoorFrame": [
+  "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_DoorFrame_Metal",
+  "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_DoorFrame_Paint"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_DoorFrame_Paint": [
+  "/Game/HorrorPuzzleMiniPack/Materials/M_HP_Surface",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_DoorFrame_Mask",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_PaintedMetal_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM"
+ ],
+ "/Game/HorrorPuzzleMiniPack/Materials/Instances/MI_HP_DoorFrame_Metal": [
+  "/Game/HorrorPuzzleMiniPack/Materials/M_HP_Surface",
+  "/Game/HorrorPuzzleMiniPack/Textures/Masks/T_HP_DoorFrame_Mask",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_Rust_ORM",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_BC",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_N",
+  "/Game/HorrorPuzzleMiniPack/Textures/Surfaces/T_HP_SteelWorn_ORM"
+ ],
+ "/Game/HearthHouse/Blueprints/BP_LivingPursuitSpawnPoint": [],
+ "/Game/HearthHouse/Blueprints/BP_LivingJumpScarePoint": [],
+ "/Game/HearthHouse/Blueprints/BP_HomeStoryDirector": [
+  "/Game/HearthHouse/Audio/S_HomeDialogueType"
+ ],
+ "/Game/HearthHouse/Blueprints/BP_HomeMode": [
+  "/Game/HearthHouse/Blueprints/BP_HomeHUD"
+ ],
+ "/Game/HearthHouse/Blueprints/BP_HomeHUD": [
+  "/Game/HearthHouse/Blueprints/BP_player",
+  "/Game/HearthHouse/UI/T_Fuse",
+  "/Game/HearthHouse/UI/T_Key",
+  "/Game/HearthHouse/UI/T_Ring"
+ ],
+ "/Game/HearthHouse/UI/T_Key": [],
+ "/Game/HearthHouse/Blueprints/BP_player": [
+  "/Game/HearthHouse/Art/MPC_HomeSight",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_0",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_1",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_2",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_3",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_4",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_5",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_6",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_7",
+  "/Game/HearthHouse/Audio/Wood/S_WoodStep_8",
+  "/Game/HearthHouse/Blueprints/BP_HomeHUD",
+  "/Game/HearthHouse/Characters/DrifterPS1/SK_Drifter_Player",
+  "/Game/HearthHouse/Motion/BS_DrifterLocomotion",
+  "/Game/door_voice/door01",
+  "/Game/door_voice/door02"
+ ],
+ "/Game/HearthHouse/Motion/BS_DrifterLocomotion": [
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin_Skeleton",
+  "/Game/HearthHouse/Characters/DrifterPS1/SK_Drifter_Player",
+  "/Game/HearthHouse/Motion/A_Idle",
+  "/Game/HearthHouse/Motion/A_Run",
+  "/Game/HearthHouse/Motion/A_Walk"
+ ],
+ "/Game/HearthHouse/Motion/A_Walk": [
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin",
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin_Skeleton"
+ ],
+ "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin_Skeleton": [
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin"
+ ],
+ "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin": [
+  "/Game/Fab/UEFN_Mannequin/M_UEFN_Mannequin",
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin_PhysicsAsset",
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin_Skeleton"
+ ],
+ "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin_PhysicsAsset": [
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin"
+ ],
+ "/Game/Fab/UEFN_Mannequin/M_UEFN_Mannequin": [],
+ "/Game/HearthHouse/Motion/A_Run": [
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin",
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin_Skeleton"
+ ],
+ "/Game/HearthHouse/Motion/A_Idle": [
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin",
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin_Skeleton"
+ ],
+ "/Game/HearthHouse/Characters/DrifterPS1/SK_Drifter_Player": [
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin_PhysicsAsset",
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin_Skeleton",
+  "/Game/HearthHouse/Characters/DrifterPS1/Drifter_PS1"
+ ],
+ "/Game/HearthHouse/Characters/DrifterPS1/Drifter_PS1": [
+  "/Game/HearthHouse/Characters/DrifterPS1/Drifter_PS1_BaseColor_512"
+ ],
+ "/Game/HearthHouse/Characters/DrifterPS1/Drifter_PS1_BaseColor_512": [],
+ "/Game/HearthHouse/UI/T_Ring": [],
+ "/Game/HearthHouse/UI/T_Fuse": [],
+ "/Game/HearthHouse/Blueprints/BP_HomeLighter": [
+  "/Game/HearthHouse/Art/Adventure/SM_Lighter"
+ ],
+ "/Game/HearthHouse/Art/Adventure/SM_Lighter": [
+  "/Game/HearthHouse/Art/Adventure/M_FoundObjects"
+ ],
+ "/Game/HearthHouse/Blueprints/BP_HomeHuntDirector": [
+  "/Game/HearthHouse/Blueprints/BP_HomeHuntMonster",
+  "/Game/HearthHouse/Motion/A_HomeVictimBite",
+  "/Game/HearthHouse/Motion/A_HomeVictimDeath",
+  "/Game/HearthHouse/Motion/A_HomeVictimGrab"
+ ],
+ "/Game/HearthHouse/Motion/A_HomeVictimGrab": [
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin",
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin_Skeleton"
+ ],
+ "/Game/HearthHouse/Motion/A_HomeVictimDeath": [
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin",
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin_Skeleton"
+ ],
+ "/Game/HearthHouse/Motion/A_HomeVictimBite": [
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin",
+  "/Game/Fab/UEFN_Mannequin/skm_uefn_mannequin_Skeleton"
+ ],
+ "/Game/HearthHouse/Blueprints/BP_HomeHuntMonster": [
+  "/Game/HearthHouse/Audio/Hunt/S_HeavyStep1",
+  "/Game/HearthHouse/Audio/Hunt/S_HeavyStep2",
+  "/Game/HearthHouse/Audio/Hunt/S_HeavyStep3",
+  "/Game/HearthHouse/Audio/Hunt/S_HeavyStep4",
+  "/Game/HearthHouse/Audio/Hunt/S_HomeMonsterCapture",
+  "/Game/HearthHouse/Audio/Hunt/S_HomeMonsterEmerge",
+  "/Game/HearthHouse/Materials/MI_Ending_MI_Zombie_Mutant_Body_Inst",
+  "/Game/HearthHouse/Materials/MI_Ending_MI_Zombie_Mutant_eye_Inst",
+  "/Game/HearthHouse/Motion/A_HomeMonsterChaseRun",
+  "/Game/HearthHouse/Motion/A_HomeMonsterSearchWalk",
+  "/Game/MonsterRoarsAndGrowls/wav/02_Ferocious_Roar",
+  "/Game/MonsterRoarsAndGrowls/wav/05_Chilling_Roar",
+  "/Game/MonsterRoarsAndGrowls/wav/16_Feral_Growl",
+  "/Game/MonsterRoarsAndGrowls/wav/22_Searching_Growl",
+  "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/ZA_Bite_ZM",
+  "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/ZA_DoorBash_ZM",
+  "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/ZA_Emerge_Male_ZM",
+  "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/ZA_Grab_ZM",
+  "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/ZA_Idle_ZM",
+  "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/ZA_Stand_Male_ZM",
+  "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/Zombie_Attack03_InPlace_ZM",
+  "/Game/Zombie_Mutant/mesh/SKM_Zombie_Mutant",
+  "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-01_Wav",
+  "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-02_Wav",
+  "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-03_Wav",
+  "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-04_Wav",
+  "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-05_Wav",
+  "/Game/Zombie_Sounds/WAV/Zombie-Male/Zombie-Male-V1_idle/Zombie-Male-V1_idle-06_Wav",
+  "/Game/door_voice/door03",
+  "/Game/door_voice/door04"
+ ],
+ "/Game/HearthHouse/Materials/MI_Ending_MI_Zombie_Mutant_eye_Inst": [
+  "/Game/HearthHouse/Materials/M_Ending_M_Zombie_Mutant_eye"
+ ],
+ "/Game/HearthHouse/Materials/M_Ending_M_Zombie_Mutant_eye": [
+  "/Game/Zombie_Mutant/textures/T_eye_BaseColor"
+ ],
+ "/Game/Zombie_Mutant/textures/T_eye_BaseColor": [],
+ "/Game/HearthHouse/Materials/MI_Ending_MI_Zombie_Mutant_Body_Inst": [
+  "/Game/HearthHouse/Materials/M_Ending_M_Zombie_Mutant_Body",
+  "/Game/Zombie_Mutant/textures/T_Body_BaseColor",
+  "/Game/Zombie_Mutant/textures/T_Body_Normal",
+  "/Game/Zombie_Mutant/textures/T_Body_OcclusionRoughnessMetallic",
+  "/Game/Zombie_Mutant/textures/T_C1_C2_C3",
+  "/Game/Zombie_Mutant/textures/T_Eye_cavity_dirt",
+  "/Game/Zombie_Mutant/textures/T_head_Leghand_nails",
+  "/Game/Zombie_Mutant/textures/T_meat_M2_M3",
+  "/Game/Zombie_Mutant/textures/T_prish_teeth_Jaw"
+ ],
+ "/Game/Zombie_Mutant/textures/T_prish_teeth_Jaw": [],
+ "/Game/Zombie_Mutant/textures/T_meat_M2_M3": [],
+ "/Game/Zombie_Mutant/textures/T_head_Leghand_nails": [],
+ "/Game/Zombie_Mutant/textures/T_Eye_cavity_dirt": [],
+ "/Game/Zombie_Mutant/textures/T_C1_C2_C3": [],
+ "/Game/Zombie_Mutant/textures/T_Body_OcclusionRoughnessMetallic": [],
+ "/Game/Zombie_Mutant/textures/T_Body_Normal": [],
+ "/Game/Zombie_Mutant/textures/T_Body_BaseColor": [],
+ "/Game/HearthHouse/Materials/M_Ending_M_Zombie_Mutant_Body": [
+  "/Game/Zombie_Mutant/materials/NewSubsurfaceProfile",
+  "/Game/Zombie_Mutant/textures/T_Body_BaseColor",
+  "/Game/Zombie_Mutant/textures/T_Body_Normal",
+  "/Game/Zombie_Mutant/textures/T_Body_OcclusionRoughnessMetallic",
+  "/Game/Zombie_Mutant/textures/T_C1_C2_C3",
+  "/Game/Zombie_Mutant/textures/T_Eye_cavity_dirt",
+  "/Game/Zombie_Mutant/textures/T_head_Leghand_nails",
+  "/Game/Zombie_Mutant/textures/T_meat_M2_M3",
+  "/Game/Zombie_Mutant/textures/T_prish_teeth_Jaw"
+ ],
+ "/Game/Zombie_Mutant/materials/NewSubsurfaceProfile": [],
+ "/Game/HearthHouse/Motion/A_HomeMonsterSearchWalk": [
+  "/Game/Zombie_Mutant/mesh/SKM_Zombie_Mutant",
+  "/Game/Zombie_Mutant/mesh/SK_Zombie_Mutant_Skeleton"
+ ],
+ "/Game/Zombie_Mutant/mesh/SK_Zombie_Mutant_Skeleton": [
+  "/Game/Zombie_Mutant/mesh/SKM_Zombie_Mutant"
+ ],
+ "/Game/Zombie_Mutant/mesh/SKM_Zombie_Mutant": [
+  "/Game/Zombie_Mutant/materials/MI_Zombie_Mutant_Body_Inst",
+  "/Game/Zombie_Mutant/materials/MI_Zombie_Mutant_eye_Inst",
+  "/Game/Zombie_Mutant/mesh/PA_Zombie_Mutant_PhysicsAsset",
+  "/Game/Zombie_Mutant/mesh/SK_Zombie_Mutant_Skeleton"
+ ],
+ "/Game/Zombie_Mutant/mesh/PA_Zombie_Mutant_PhysicsAsset": [
+  "/Game/Zombie_Mutant/mesh/SKM_Zombie_Mutant"
+ ],
+ "/Game/Zombie_Mutant/materials/MI_Zombie_Mutant_eye_Inst": [
+  "/Game/Zombie_Mutant/materials/M_Zombie_Mutant_eye"
+ ],
+ "/Game/Zombie_Mutant/materials/M_Zombie_Mutant_eye": [
+  "/Game/Zombie_Mutant/textures/T_eye_BaseColor"
+ ],
+ "/Game/Zombie_Mutant/materials/MI_Zombie_Mutant_Body_Inst": [
+  "/Game/Zombie_Mutant/materials/M_Zombie_Mutant_Body",
+  "/Game/Zombie_Mutant/textures/T_Body_BaseColor",
+  "/Game/Zombie_Mutant/textures/T_Body_Normal",
+  "/Game/Zombie_Mutant/textures/T_Body_OcclusionRoughnessMetallic",
+  "/Game/Zombie_Mutant/textures/T_C1_C2_C3",
+  "/Game/Zombie_Mutant/textures/T_Eye_cavity_dirt",
+  "/Game/Zombie_Mutant/textures/T_head_Leghand_nails",
+  "/Game/Zombie_Mutant/textures/T_meat_M2_M3",
+  "/Game/Zombie_Mutant/textures/T_prish_teeth_Jaw"
+ ],
+ "/Game/Zombie_Mutant/materials/M_Zombie_Mutant_Body": [
+  "/Game/Zombie_Mutant/materials/NewSubsurfaceProfile",
+  "/Game/Zombie_Mutant/textures/T_Body_BaseColor",
+  "/Game/Zombie_Mutant/textures/T_Body_Normal",
+  "/Game/Zombie_Mutant/textures/T_Body_OcclusionRoughnessMetallic",
+  "/Game/Zombie_Mutant/textures/T_C1_C2_C3",
+  "/Game/Zombie_Mutant/textures/T_Eye_cavity_dirt",
+  "/Game/Zombie_Mutant/textures/T_head_Leghand_nails",
+  "/Game/Zombie_Mutant/textures/T_meat_M2_M3",
+  "/Game/Zombie_Mutant/textures/T_prish_teeth_Jaw"
+ ],
+ "/Game/HearthHouse/Motion/A_HomeMonsterChaseRun": [
+  "/Game/Zombie_Mutant/mesh/SKM_Zombie_Mutant",
+  "/Game/Zombie_Mutant/mesh/SK_Zombie_Mutant_Skeleton"
+ ],
+ "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/Zombie_Attack03_InPlace_ZM": [
+  "/Game/Zombie_Mutant/mesh/SKM_Zombie_Mutant",
+  "/Game/Zombie_Mutant/mesh/SK_Zombie_Mutant_Skeleton"
+ ],
+ "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/ZA_Stand_Male_ZM": [
+  "/Game/Zombie_Mutant/mesh/SKM_Zombie_Mutant",
+  "/Game/Zombie_Mutant/mesh/SK_Zombie_Mutant_Skeleton"
+ ],
+ "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/ZA_Idle_ZM": [
+  "/Game/Zombie_Mutant/mesh/SKM_Zombie_Mutant",
+  "/Game/Zombie_Mutant/mesh/SK_Zombie_Mutant_Skeleton"
+ ],
+ "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/ZA_Grab_ZM": [
+  "/Game/Zombie_Mutant/mesh/SKM_Zombie_Mutant",
+  "/Game/Zombie_Mutant/mesh/SK_Zombie_Mutant_Skeleton"
+ ],
+ "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/ZA_Emerge_Male_ZM": [
+  "/Game/Zombie_Mutant/mesh/SKM_Zombie_Mutant",
+  "/Game/Zombie_Mutant/mesh/SK_Zombie_Mutant_Skeleton"
+ ],
+ "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/ZA_DoorBash_ZM": [
+  "/Game/Zombie_Mutant/mesh/SKM_Zombie_Mutant",
+  "/Game/Zombie_Mutant/mesh/SK_Zombie_Mutant_Skeleton"
+ ],
+ "/Game/MyProjects/Blueprints/Enemies/MutantAnimations/ZombieMutant/ZA_Bite_ZM": [
+  "/Game/Zombie_Mutant/mesh/SKM_Zombie_Mutant",
+  "/Game/Zombie_Mutant/mesh/SK_Zombie_Mutant_Skeleton"
+ ],
+ "/Game/HearthHouse/Blueprints/BP_FallingHallPainting": [],
+ "/Game/HearthHouse/Art/M_Walnut": [],
+ "/Game/HearthHouse/Art/M_Iron": [],
+ "/Game/HearthHouse/Art/M_HomeWallCoverage": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/M_HomePixelSight": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/HearthHouse/Art/M_HomePixelResolve": [
+  "/Game/HearthHouse/Art/MPC_HomeSight"
+ ],
+ "/Game/Fab/PS1_Computer/Old_Computer_V31": [
+  "/Game/Fab/PS1_Computer/Materials/Screen"
+ ],
+ "/Game/Fab/PS1_Computer/Materials/Screen": [
+  "/Game/Fab/PS1_Computer/Textures/Screen_Emit",
+  "/Game/MSPresets/MS_DefaultMaterial/MS_DefaultMaterial"
+ ],
+ "/Game/MSPresets/MS_DefaultMaterial/MS_DefaultMaterial": [
+  "/Game/MSPresets/MS_DefaultMaterial/Functions/MF_DetailNormalTiling",
+  "/Game/MSPresets/MS_DefaultMaterial/Functions/MF_Emissive",
+  "/Game/MSPresets/MS_DefaultMaterial/Functions/MF_MapAdjustments",
+  "/Game/MSPresets/MS_DefaultMaterial/Functions/MF_Tiling",
+  "/Game/MSPresets/MS_DefaultTextures/T_Alpha_Black",
+  "/Game/MSPresets/MS_DefaultTextures/T_Alpha_Grey",
+  "/Game/MSPresets/MS_DefaultTextures/T_Normal",
+  "/Game/MSPresets/MS_DefaultTextures/T_srgb_Black"
+ ],
+ "/Game/MSPresets/MS_DefaultMaterial/Functions/MF_Tiling": [],
+ "/Game/MSPresets/MS_DefaultMaterial/Functions/MF_MapAdjustments": [],
+ "/Game/MSPresets/MS_DefaultMaterial/Functions/MF_Emissive": [],
+ "/Game/MSPresets/MS_DefaultMaterial/Functions/MF_DetailNormalTiling": [],
+ "/Game/MSPresets/MS_DefaultTextures/T_srgb_Black": [],
+ "/Game/MSPresets/MS_DefaultTextures/T_Normal": [],
+ "/Game/MSPresets/MS_DefaultTextures/T_Alpha_Grey": [],
+ "/Game/MSPresets/MS_DefaultTextures/T_Alpha_Black": [],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/painting_motel/StaticMeshes/painting_motel": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/painting_motel/Materials/props"
+ ],
+ "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/painting_motel/Materials/props": [
+  "/Game/Fab/PSX_Motel_Kit_Free_-_Motel_Room_Sampler/painting_motel/Textures/atlas"
+ ]
+}
